@@ -52,6 +52,13 @@ def hazirla(metinler, hiz, deneme):
     L = [c for m in metinler for c in coz(m)]
     with ProcessPoolExecutor(min(3, os.cpu_count() or 1), mp_context=multiprocessing.get_context('spawn')) as p: list(p.map(cumle, L, [hiz] * len(L), [deneme] * len(L)))
 
+def puanla(metin, a):
+    """48 kHz kaydı dinleyip metinle benzerliğini ölçer (1 = birebir)."""
+    _yukle()
+    if not _asr: return 1., ''
+    duy = dinle(a, SR); g = sade(duy); C = [w for c in coz(metin) for w in c]
+    return max(difflib.SequenceMatcher(None, sade(' '.join(w[i] for w in C)), g).ratio() for i in (0, 1)), duy
+
 def _cumle(c, hiz, deneme):
     from piper_tts import SynthesisConfig
     v = _yukle(); sr = v.config.sample_rate

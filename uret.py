@@ -12,7 +12,7 @@ def srt(Z, yol):
     yol.write_text('\n'.join(f"{i}\n{f(max(0, g['b']))} --> {f(g['s'])}\n{' '.join(k['y'] for k in g['k'])}\n" for i, g in enumerate(Z['altyazi'], 1)), encoding='utf-8')
 def uret(yol, a):
     ep = json.loads(pathlib.Path(yol).read_text(encoding='utf-8')); D = KOK / 'cikti' / ep['id']; D.mkdir(parents=True, exist_ok=True); zj = D / 'zaman.json'
-    imza = json.dumps(ep, sort_keys=True) + hashlib.sha1(b''.join((KOK / 'gizem' / f).read_bytes() for f in ('kurgu.py', 'sentez.py', 'seslendirme.py'))).hexdigest(); im = D / '.imza'
+    imza = json.dumps(ep, sort_keys=True) + hashlib.sha1(b''.join((KOK / 'gizem' / f).read_bytes() for f in ('kurgu.py', 'sentez.py', 'seslendirme.py', 'gemini_ses.py', '../ayarlar.json'))).hexdigest(); im = D / '.imza'
     if not (zj.exists() and (D / 'ses.wav').exists() and im.exists() and im.read_text() == imza):
         print('1/3 seslendirme ve ses tasarımı'); Z, ses, rapor = kurgu.cizelge(ep)
         for p, y, d in rapor: print(f'   {"!" if p < .85 else " "} {p:.2f}  {y}' + (f'   → duyulan: {d}' if p < .93 and d else ''))

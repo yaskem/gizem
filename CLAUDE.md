@@ -15,15 +15,19 @@ python3 uret.py <bölüm> --taslak               # düşük çözünürlüklü h
 
 ## Nasıl çalışır
 1. **Senaryo** (`gizem/senarist.py`): bölüm JSON'u yoksa Claude API web araştırmasıyla yazar; `dogrula()` hataları render'dan önce yakalayıp modele geri verir (en çok 4 deneme). Bekleyen konu 3'ün altına inince yeni konu önerir.
-2. **Seslendirme** (`gizem/seslendirme.py`): Piper `fahrettin` sesi. Her cümle en çok 5 kez üretilir, Whisper ile dinlenip en anlaşılırı seçilir. Kelime zamanları fonem hizalamasından gelir. Cümleler `cikti/.onbellek` içinde saklanır.
+2. **Seslendirme** (`gizem/gemini_ses.py`): Gemini 3.8 Flash TTS. Motor, ses ve ton `ayarlar.json` içinde. Bütün bölüm tek istekte okunur, sonra sahnelere bölünür; Whisper puanı 0,90 altındaysa en çok 3 deneme. Gemini kelime zamanı vermez: aynı metin Piper ile de üretilir (`seslendirme.py`, zamanları bilinir) ve DTW ile Gemini kaydına eşlenir. Ton talimatı yalnız `speechMetadata.style` alanına yazılır; metne yazılırsa sesli okunur. `ses_motoru: "piper"` çevrimdışı yedektir. Kayıtlar `cikti/.onbellek` içinde saklanır.
 3. **Kurgu** (`gizem/kurgu.py`): JSON'daki `"kelime"` bağlarını saniyeye çevirir → `cikti/<id>/zaman.json`; görüntüdeki her olaya sesini ekler (`olaylar()`), müzik/ortam/efekti konuşmanın altına çekip −14 LUFS'a miksler.
 4. **Ses sentezi** (`gizem/sentez.py`): bütün efektler, ortam sesleri ve müzik numpy ile sentezlenir.
 5. **Görüntü** (`motor/`): `isle.mjs` başsız Chromium'da Three.js ile kareleri paralel işler. Her kare yalnız zamana bağlıdır; `Math.random`/`Date` KULLANMA, `tohum()` kullan, yoksa işçiler arasında görüntü sıçrar.
+
+## Anahtarlar
+Bulut oturumunda Gemini anahtarı ağ vekilinden otomatik eklenir (`x-goog-api-key`); kullanıcıdan isteme. Başka makinede `GEMINI_API_KEY` ortam değişkeni okunur.
 
 ## Dosyalar
 | Yol | İçerik |
 |---|---|
 | `uret.py` | Ana komut |
+| `ayarlar.json` · `ses_dene.py` | Ses ayarları · ses örneği üretme (`python3 ses_dene.py bolumler/dyatlov.json Charon Algieba`) |
 | `KATALOG.md` | Bölüm JSON'unun bütün alanları. Senarist bunu sistem istemi olarak okur: motora özellik eklersen burayı da güncelle |
 | `konular.json` | Konu kuyruğu (`bekliyor` / `yazildi`; `id` varsa hazır senaryo kullanılır) |
 | `bolumler/*.json` | Bölüm senaryoları. `dyatlov.json` örnek alınır |
@@ -48,8 +52,8 @@ python3 uret.py <bölüm> --taslak               # düşük çözünürlüklü h
 
 ## Kalan işler
 - [ ] Flannan Adası: senaryo hazır ve doğrulandı, kullanıcının isteğiyle render'ı bekletiliyor. Onay gelince `python3 uret.py --siradaki`.
-- [ ] Depo: kod bir GitHub deposuna konmalı; Actions ancak o zaman her gün çalışır. Depo gizli anahtarı: `ANTHROPIC_API_KEY`.
+- [ ] Depo: kod bir GitHub deposuna konmalı; Actions ancak o zaman her gün çalışır. Depo gizli anahtarları: `ANTHROPIC_API_KEY`, `GEMINI_API_KEY`. Kullanıcının GitHub hesabı Claude'a bağlı değildi; bağlanınca `gizem-fabrikasi` adlı private depo formu yeniden açılmalı.
 - [ ] `senarist.yaz()` ve `konu_oner()` gerçek API çağrısıyla denenmedi (anahtar yoktu); doğrulayıcı ve hazır senaryolu kuyruk yalnız seslendirme başlangıcına kadar denendi.
 - [ ] YouTube/Instagram/TikTok'a otomatik yükleme yok; video ve `paylasim.txt` elle yüklenir.
-- [ ] Ses doğallığı: Piper anlaşılır ama biraz mekanik. Daha iyi model için `GIZEM_SES=<model.onnx>` ya da `seslendirme._cumle` değiştirilebilir.
+- [ ] **Ses seçimi kullanıcıda** (Charon / Algieba / Gacrux). Seçince `ayarlar.json` → `gemini_ses`, sonra Dyatlov yeniden render. Ses seçilmeden render ALMA (kod da engeller). Gemini ile tam bölüm (11 sahne) henüz denenmedi; yalnız ilk 2 sahne denendi.
 - [ ] Çeşitlilik: şehir, iç mekân ve uzay ortamları yok; kuyruktaki bazı konular (Wow! sinyali, dans salgını, Antikythera) bunlara ihtiyaç duyar.

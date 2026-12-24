@@ -16,7 +16,7 @@ jobs:
         with: {path: modeller, key: modeller-1}
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && ./kur.sh
       - run: python3 uret.py --siradaki --adet "$ADET"
-        env: {ANTHROPIC_API_KEY: "${{ secrets.ANTHROPIC_API_KEY }}", ADET: "${{ inputs.adet || '1' }}"}
+        env: {ANTHROPIC_API_KEY: "${{ secrets.ANTHROPIC_API_KEY }}", GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", ADET: "${{ inputs.adet || '1' }}"}
       - uses: actions/upload-artifact@v4
         with: {name: "video-${{ github.run_number }}", path: "cikti/*/*.mp4\ncikti/*/kapak.jpg\ncikti/*/paylasim.txt\ncikti/*/altyazi.srt"}
       - run: |

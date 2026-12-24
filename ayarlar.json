@@ -1,0 +1,6 @@
+{
+ "ses_motoru": "gemini",
+ "gemini_model": "gemini-3.8-flash-tts",
+ "gemini_ses": null,
+ "gemini_ton": "Calm, mysterious documentary narrator. Low, intimate, restrained voice with quiet tension; measured, unhurried pace, short meaningful pauses between sentences. Never theatrical, cheerful or salesy. Natural native Turkish (Istanbul) pronunciation."
+}
