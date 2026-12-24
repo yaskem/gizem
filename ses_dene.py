@@ -6,6 +6,6 @@ from gizem import gemini_ses as g, seslendirme as sl
 if __name__ == '__main__':
     M = [s['metin'] for s in json.loads(pathlib.Path(sys.argv[1]).read_text())['sahneler'][:2]]; t = '\n'.join(map(g.okunus, M)); D = pathlib.Path('cikti/ses-ornekleri'); D.mkdir(parents=True, exist_ok=True)
     with ThreadPoolExecutor(3) as p: S = list(p.map(lambda v: g.uret(t, v), sys.argv[2:]))
-    for i, (v, a) in enumerate(zip(sys.argv[2:], S), 1):
+    for i, (v, a) in enumerate(zip(sys.argv[2:], S), len(list(D.glob('*.mp3'))) + 1):
         y = D / f'{i}-{v}.mp3'; subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'f32le', '-ar', '48000', '-ac', '1', '-i', '-', '-af', 'loudnorm=I=-16:TP=-1.5', '-ar', '48000', '-b:a', '192k', str(y)], input=a.tobytes(), check=True)
         print(y, f'{len(a) / 48000:.1f} sn', [round(x, 3) if isinstance(x, float) else x for x in sl.puanla(' '.join(M), a)])
