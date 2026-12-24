@@ -1,0 +1,6 @@
+numpy
+scipy
+onnx
+piper-tts==1.9.2
+sherpa-onnx==2.0.4
+anthropic>=1.1.0

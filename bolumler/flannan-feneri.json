@@ -1,0 +1,617 @@
+{
+ "id": "flannan-feneri",
+ "baslik": "3 Fener Bekçisi Bir Gecede Yok Oldu… Flannan Adası",
+ "aciklama": "1900 yılının aralık ayında, İskoçya açıklarındaki ıssız bir adada üç fener bekçisi iz bırakmadan kayboldu. Sence onlara ne oldu?",
+ "etiketler": [
+  "flannan",
+  "denizfeneri",
+  "gizem",
+  "gizemliolaylar",
+  "çözülemeyen",
+  "shorts",
+  "keşfet"
+ ],
+ "kaynaklar": [
+  "https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse",
+  "https://blog.nrscotland.gov.uk/2023/12/12/flannan-isles-lighthouse-keepers-the-disappearance/",
+  "https://www.nlb.org.uk/history/flannan-isles/"
+ ],
+ "kapak_an": 1.2,
+ "sahneler": [
+  {
+   "metin": "Üç adam, ıssız bir adadaki fenerde, bir gecede yok oldu.",
+   "ortam": {
+    "tip": "okyanus",
+    "zaman": "firtina",
+    "dalga": 1.6
+   },
+   "gerilim": 0.8,
+   "nesneler": [
+    {
+     "tip": "deniz_feneri",
+     "kelime": "yok"
+    }
+   ],
+   "kamera": [
+    {
+     "tip": "yaklas",
+     "mesafe": [
+      46,
+      36
+     ],
+     "yukseklik": [
+      -2,
+      0
+     ]
+    },
+    {
+     "tip": "alcak",
+     "kelime": "yok",
+     "aci": [
+      22,
+      14
+     ],
+     "mesafe": [
+      30,
+      34
+     ],
+     "yukseklik": [
+      -5,
+      -4
+     ]
+    }
+   ],
+   "grafik": [
+    {
+     "tip": "sayi",
+     "deger": 3,
+     "basla": 0,
+     "sure_say": 0.3,
+     "alt": "bekçi",
+     "an": 0.05,
+     "bitis_kelime": "fenerde"
+    }
+   ],
+   "sfx": [
+    {
+     "tip": "gokgurultusu",
+     "kelime": "yok",
+     "ses": 0.6
+    }
+   ]
+  },
+  {
+   "metin": "Geriye tek bir iz bile kalmadı. Bugün bile, kimse gerçeği bilmiyor.",
+   "ortam": {
+    "tip": "okyanus",
+    "zaman": "gece",
+    "dalga": 0.8
+   },
+   "gecis": "karart",
+   "gerilim": 0.2,
+   "bosluk": 0.4,
+   "nesneler": [
+    {
+     "tip": "deniz_feneri",
+     "sonuk": true
+    }
+   ],
+   "kamera": {
+    "tip": "uzaklas",
+    "aci": [
+     -30,
+     -20
+    ],
+    "mesafe": [
+     34,
+     44
+    ],
+    "yukseklik": [
+     1,
+     4
+    ]
+   },
+   "grafik": [
+    {
+     "tip": "baslik",
+     "metin": "Flannan Feneri",
+     "an": 0.1
+    }
+   ]
+  },
+  {
+   "metin": "Aralık [1900|bin dokuz yüz]. İskoçya açıklarında, küçücük bir ada. Fenerin ışığı günlerdir *yanmıyordu*.",
+   "ortam": {
+    "tip": "harita",
+    "deniz": true,
+    "tohum": 4
+   },
+   "gecis": "zoom",
+   "gerilim": 0.35,
+   "nesneler": [
+    {
+     "tip": "rota",
+     "an": 0.4,
+     "bitis_kelime": "ada",
+     "noktalar": [
+      {
+       "x": 6,
+       "z": -5,
+       "ad": "İskoçya",
+       "an": 0.3
+      },
+      {
+       "x": 2,
+       "z": -1
+      },
+      {
+       "x": -2,
+       "z": 3,
+       "ad": "Flannan Adası",
+       "kelime": "küçücük"
+      }
+     ]
+    }
+   ],
+   "kamera": {
+    "tip": "dron",
+    "aci": [
+     30,
+     -6
+    ],
+    "mesafe": [
+     19,
+     10
+    ],
+    "yukseklik": [
+     16,
+     7
+    ]
+   },
+   "grafik": [
+    {
+     "tip": "konum",
+     "metin": "Kuzey Atlantik",
+     "alt": "26 Aralık 1900",
+     "an": 0.15
+    }
+   ]
+  },
+  {
+   "metin": "Yardım gemisi yaklaştı, düdük çaldı, işaret fişeği attı. Cevap *yoktu*.",
+   "ortam": {
+    "tip": "okyanus",
+    "zaman": "safak",
+    "dalga": 0.8
+   },
+   "gecis": "savrul",
+   "gerilim": 0.45,
+   "nesneler": [
+    {
+     "tip": "gemi",
+     "z": 6,
+     "x": -3
+    },
+    {
+     "tip": "deniz_feneri",
+     "sonuk": true,
+     "x": 9,
+     "z": -26
+    }
+   ],
+   "kamera": [
+    {
+     "tip": "yaklas",
+     "aci": [
+      -30,
+      -14
+     ],
+     "mesafe": [
+      34,
+      28
+     ],
+     "yukseklik": [
+      4,
+      3
+     ]
+    },
+    {
+     "tip": "alcak",
+     "kelime": "işaret",
+     "aci": [
+      16,
+      8
+     ],
+     "mesafe": [
+      27,
+      30
+     ],
+     "yukseklik": [
+      1,
+      2
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "tip": "can",
+     "kelime": "düdük",
+     "ses": 0.4
+    },
+    {
+     "tip": "alt_vurus",
+     "kelime": "yoktu",
+     "ses": 0.5
+    }
+   ]
+  },
+  {
+   "metin": "İçeride yataklar dağınıktı, saat *durmuştu*. Ve bir yağmurluk hâlâ askıdaydı.",
+   "ortam": {
+    "tip": "orman",
+    "zaman": "safak",
+    "kar": 0,
+    "acik": 14
+   },
+   "gecis": "kes",
+   "gerilim": 0.55,
+   "nesneler": [
+    {
+     "tip": "ev",
+     "kar": 0,
+     "kelime": "durmuştu"
+    },
+    {
+     "tip": "siluet",
+     "x": 3.2,
+     "z": 3,
+     "kelime": "yağmurluk",
+     "boy": 1.1
+    }
+   ],
+   "kamera": [
+    {
+     "tip": "yaklas",
+     "aci": [
+      -10,
+      6
+     ],
+     "mesafe": [
+      17,
+      12
+     ],
+     "yukseklik": [
+      1.4,
+      0.8
+     ]
+    },
+    {
+     "tip": "yakin",
+     "hedef": 1,
+     "kelime": "yağmurluk",
+     "aci": [
+      -14,
+      4
+     ],
+     "mesafe": [
+      9,
+      6
+     ],
+     "yukseklik": [
+      0.5,
+      0.2
+     ]
+    }
+   ],
+   "grafik": [
+    {
+     "tip": "etiketler",
+     "liste": [
+      {
+       "metin": "Yataklar dağınık",
+       "kelime": "yataklar"
+      },
+      {
+       "metin": "Saat durmuş",
+       "kelime": "saat"
+      }
+     ],
+     "kelime": "yataklar",
+     "bitis_kelime": "hâlâ"
+    }
+   ],
+   "sfx": [
+    {
+     "tip": "saat",
+     "an": 0,
+     "sure": 2.6,
+     "ses": 0.35
+    }
+   ],
+   "poz": 1.35
+  },
+  {
+   "metin": "Yani biri, o fırtınaya *montsuz* çıkmıştı.",
+   "ortam": {
+    "tip": "okyanus",
+    "zaman": "firtina",
+    "dalga": 1.8
+   },
+   "gecis": "flas",
+   "gerilim": 0.8,
+   "nesneler": [
+    {
+     "tip": "deniz_feneri"
+    }
+   ],
+   "kamera": {
+    "tip": "alcak",
+    "aci": [
+     -24,
+     -14
+    ],
+    "mesafe": [
+     36,
+     30
+    ],
+    "yukseklik": [
+     -6,
+     -5
+    ]
+   },
+   "sfx": [
+    {
+     "tip": "gokgurultusu",
+     "an": 0,
+     "ses": 0.6
+    }
+   ]
+  },
+  {
+   "metin": "Batı iskelesinde, demir korkuluklar bile yerinden *sökülmüştü*.",
+   "ortam": {
+    "tip": "okyanus",
+    "zaman": "firtina",
+    "dalga": 2
+   },
+   "gecis": "savrul",
+   "gerilim": 0.85,
+   "nesneler": [
+    {
+     "tip": "deniz_feneri"
+    }
+   ],
+   "kamera": [
+    {
+     "tip": "yaklas",
+     "aci": [
+      30,
+      18
+     ],
+     "mesafe": [
+      42,
+      34
+     ],
+     "yukseklik": [
+      4,
+      0
+     ]
+    },
+    {
+     "tip": "alcak",
+     "kelime": "korkuluklar",
+     "aci": [
+      -8,
+      2
+     ],
+     "mesafe": [
+      28,
+      24
+     ],
+     "yukseklik": [
+      -6,
+      -6
+     ]
+    }
+   ],
+   "sarsinti": [
+    {
+     "kelime": "sökülmüştü",
+     "guc": 1.2
+    }
+   ],
+   "sfx": [
+    {
+     "tip": "darbe",
+     "kelime": "sökülmüştü",
+     "ses": 0.6
+    }
+   ]
+  },
+  {
+   "metin": "Resmî rapora göre, dev bir *dalga* üçünü birden yakalayıp denize sürükledi. Ama bunu gören kimse yoktu.",
+   "ortam": {
+    "tip": "masa"
+   },
+   "gecis": "flas",
+   "gerilim": 0.45,
+   "nesneler": [
+    {
+     "tip": "dosya",
+     "baslik": "RESMÎ RAPOR",
+     "satirlar": [
+      "Yer: Flannan Adası",
+      "Tarih: 8 Ocak 1901",
+      "Kayıp: 3 bekçi"
+     ],
+     "fotolar": [
+      "Bekçi",
+      "Ekip",
+      "1900"
+     ],
+     "damga": "KAYIP",
+     "kelime": "dalga"
+    }
+   ],
+   "kamera": [
+    {
+     "tip": "tepeden",
+     "aci": [
+      -12,
+      4
+     ],
+     "mesafe": [
+      4,
+      3
+     ],
+     "yukseklik": [
+      10.5,
+      8.8
+     ]
+    },
+    {
+     "tip": "tepeden",
+     "kelime": "dalga",
+     "aci": [
+      8,
+      15
+     ],
+     "mesafe": [
+      3.4,
+      2.8
+     ],
+     "yukseklik": [
+      8.4,
+      7.2
+     ]
+    }
+   ],
+   "sarsinti": [
+    {
+     "kelime": "dalga",
+     "guc": 0.7
+    }
+   ]
+  },
+  {
+   "metin": "Anlatılan yarım kalmış sofra ise, sonradan yazılan bir şiirden geliyor. Cesetleri ise, hiçbir zaman *bulunamadı*.",
+   "ortam": {
+    "tip": "okyanus",
+    "zaman": "gece",
+    "dalga": 0.6
+   },
+   "gecis": "karart",
+   "gerilim": 0.5,
+   "nesneler": [
+    {
+     "tip": "isik_sutunu",
+     "noktalar": [
+      [
+       -3,
+       0
+      ],
+      [
+       0,
+       -2
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     "an": 0.2
+    }
+   ],
+   "kamera": {
+    "tip": "yaklas",
+    "mesafe": [
+     24,
+     17
+    ],
+    "yukseklik": [
+     5,
+     3
+    ]
+   }
+  },
+  {
+   "metin": "Kurallara göre fener asla boş bırakılmazdı. Peki, üçü birden neden dışarı çıktı? Sence o gece ne gördüler?",
+   "ortam": {
+    "tip": "okyanus",
+    "zaman": "firtina",
+    "dalga": 1.5
+   },
+   "gecis": "parazit",
+   "gerilim": 0.9,
+   "bosluk": 0.5,
+   "nesneler": [
+    {
+     "tip": "deniz_feneri",
+     "kelime": "gördüler"
+    }
+   ],
+   "kamera": [
+    {
+     "tip": "yorunge",
+     "aci": [
+      -40,
+      -15
+     ],
+     "mesafe": [
+      40,
+      36
+     ],
+     "yukseklik": [
+      4,
+      1
+     ]
+    },
+    {
+     "tip": "alcak",
+     "kelime": "Peki",
+     "aci": [
+      18,
+      8
+     ],
+     "mesafe": [
+      36,
+      29
+     ],
+     "yukseklik": [
+      -6,
+      -5
+     ]
+    },
+    {
+     "tip": "yaklas",
+     "kelime": "Sence",
+     "aci": [
+      -4,
+      2
+     ],
+     "mesafe": [
+      44,
+      30
+     ],
+     "yukseklik": [
+      2,
+      5
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "tip": "kalp",
+     "kelime": "Peki",
+     "ses": 0.4
+    },
+    {
+     "tip": "yukselis",
+     "kelime": "gördüler",
+     "gecikme": 0.4,
+     "ses": 0.4
+    }
+   ]
+  }
+ ]
+}

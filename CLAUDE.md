@@ -1,0 +1,55 @@
+# Gizem Fabrikası
+Türkçe, dikey (1080×1920, 30 fps, ~60 sn) 3D animasyonlu gizem videolarını uçtan uca kodla üretir. Hazır görsel, stok video ya da ses örneği kullanılmaz.
+
+## Komutlar
+```bash
+./kur.sh                                       # bir kez: paketler + ses modelleri (modeller/ git'e girmez)
+python3 uret.py bolumler/dyatlov.json          # tek bölüm
+python3 uret.py --siradaki [--adet 3]          # konular.json'daki sıradaki konu
+python3 uret.py <bölüm> --ses                  # yalnız seslendirme + miks (~1-2 dk)
+python3 uret.py <bölüm> --kareler 1.5,20,45    # yalnız önizleme kareleri → cikti/<id>/kareler
+python3 uret.py <bölüm> --taslak               # düşük çözünürlüklü hızlı render
+```
+Çıktı `cikti/<id>/`: `<id>.mp4`, `kapak.jpg`, `altyazi.srt`, `paylasim.txt` (başlık, açıklama, etiket, kaynak).
+4 çekirdekli, GPU'suz makinede 60 sn'lik video ~7-8 dk'da render olur. GPU'lu makinede `GIZEM_GPU=1` denenebilir (test edilmedi). Yarıda kesilen render aynı komutla kaldığı parçadan sürer.
+
+## Nasıl çalışır
+1. **Senaryo** (`gizem/senarist.py`): bölüm JSON'u yoksa Claude API web araştırmasıyla yazar; `dogrula()` hataları render'dan önce yakalayıp modele geri verir (en çok 4 deneme). Bekleyen konu 3'ün altına inince yeni konu önerir.
+2. **Seslendirme** (`gizem/seslendirme.py`): Piper `fahrettin` sesi. Her cümle en çok 5 kez üretilir, Whisper ile dinlenip en anlaşılırı seçilir. Kelime zamanları fonem hizalamasından gelir. Cümleler `cikti/.onbellek` içinde saklanır.
+3. **Kurgu** (`gizem/kurgu.py`): JSON'daki `"kelime"` bağlarını saniyeye çevirir → `cikti/<id>/zaman.json`; görüntüdeki her olaya sesini ekler (`olaylar()`), müzik/ortam/efekti konuşmanın altına çekip −14 LUFS'a miksler.
+4. **Ses sentezi** (`gizem/sentez.py`): bütün efektler, ortam sesleri ve müzik numpy ile sentezlenir.
+5. **Görüntü** (`motor/`): `isle.mjs` başsız Chromium'da Three.js ile kareleri paralel işler. Her kare yalnız zamana bağlıdır; `Math.random`/`Date` KULLANMA, `tohum()` kullan, yoksa işçiler arasında görüntü sıçrar.
+
+## Dosyalar
+| Yol | İçerik |
+|---|---|
+| `uret.py` | Ana komut |
+| `KATALOG.md` | Bölüm JSON'unun bütün alanları. Senarist bunu sistem istemi olarak okur: motora özellik eklersen burayı da güncelle |
+| `konular.json` | Konu kuyruğu (`bekliyor` / `yazildi`; `id` varsa hazır senaryo kullanılır) |
+| `bolumler/*.json` | Bölüm senaryoları. `dyatlov.json` örnek alınır |
+| `motor/motor.js` | Kamera, geçiş, ışık patlaması/alan derinliği/renk, kare çizimi |
+| `motor/ortamlar.js` · `nesneler.js` | 3D ortamlar ve nesneler |
+| `motor/grafik.js` | Altyazı ve hareketli grafikler |
+| `.github/workflows/uret.yml` | Günlük otomatik üretim (henüz çalıştırılmadı) |
+
+## Yeni bölüm eklemek
+**Otomatik:** `konular.json`'a `{"konu":"…","durum":"bekliyor"}` ekle → `python3 uret.py --siradaki` (`ANTHROPIC_API_KEY` ya da `ant auth login` gerekir).
+**Elle / Claude Code oturumunda (API anahtarı gerekmez):**
+1. Olguları en az iki kaynaktan doğrula; doğrulanamayanı ve efsaneleri gerçek gibi yazma.
+2. `KATALOG.md`'yi oku, `bolumler/<id>.json` yaz (110-150 kelime).
+3. Doğrula: `python3 -c "import json;from gizem import senarist as s;print(s.dogrula(json.load(open('bolumler/<id>.json'))))"` → `[]` olmalı.
+4. `--ses` ile süreye bak (50-65 sn), her sahneden **en çok bir** kare kontrol et, sonra render al.
+
+## Kurallar
+- Kare kontrolünü en aza indir: yeni bölümde tek `--kareler` turu yeter; değişmeyen sahneye yeniden bakma.
+- Kan/ceset gösterme; ölüler ışık sütunuyla temsil edilir. Gerçek kişilere saygılı ol.
+- Ses lisansı: `fahrettin` ve `fettah` modellerinin veri seti CC0. Piper `dfki` sesi CC BY-NC-SA'dır, gelir getiren kanalda KULLANMA.
+- Yeni nesne = `nesneler.js` içindeki `N`'e fabrika fonksiyonu (`merkez` + `gun(lt,T0,cam)` döner) + sesi `kurgu.olaylar()` + `KATALOG.md` satırı.
+
+## Kalan işler
+- [ ] Flannan Adası: senaryo hazır ve doğrulandı, kullanıcının isteğiyle render'ı bekletiliyor. Onay gelince `python3 uret.py --siradaki`.
+- [ ] Depo: kod bir GitHub deposuna konmalı; Actions ancak o zaman her gün çalışır. Depo gizli anahtarı: `ANTHROPIC_API_KEY`.
+- [ ] `senarist.yaz()` ve `konu_oner()` gerçek API çağrısıyla denenmedi (anahtar yoktu); doğrulayıcı ve hazır senaryolu kuyruk yalnız seslendirme başlangıcına kadar denendi.
+- [ ] YouTube/Instagram/TikTok'a otomatik yükleme yok; video ve `paylasim.txt` elle yüklenir.
+- [ ] Ses doğallığı: Piper anlaşılır ama biraz mekanik. Daha iyi model için `GIZEM_SES=<model.onnx>` ya da `seslendirme._cumle` değiştirilebilir.
+- [ ] Çeşitlilik: şehir, iç mekân ve uzay ortamları yok; kuyruktaki bazı konular (Wow! sinyali, dans salgını, Antikythera) bunlara ihtiyaç duyar.
