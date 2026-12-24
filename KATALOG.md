@@ -12,6 +12,8 @@ Her nesne/kamera/grafik/sfx öğesinde an, saniye yerine **kelimeye** bağlanır
 ## Sahne alanları
 `metin`, `ortam`, `nesneler`, `kamera`, `grafik`, `gecis` (flas|savrul|zoom|parazit|karart|kes), `gerilim` 0-1 (müzik), `sarsinti` [{kelime, guc 0.5-1.5}], `sfx` [{tip, kelime, ses 0-1}], `sessizlik` [{kelime, sure}], `bosluk` (sahne sonu es, sn), `poz` (pozlama, 1).
 
+`ton`: anlatıcının o sahnedeki okuma biçimi, kısa İngilizce tarif (ör. "Near-whisper, haunting question."). Her sahnede ver; akışla birlikte değişsin.
+
 **ortam** `{tip, zaman}` — tip: kar_dagi (`egim`, `agac`: sayı), orman (`kar`:0/1, `acik`: açıklık yarıçapı), okyanus (`dalga` 0.5-2), col, harita (`deniz`:true, `tohum`, `renk`), masa, bosluk (`renk`). zaman: gece | firtina | safak | gunduz | kizil (masa/bosluk/harita'da gerekmez). `sis`: çarpan.
 
 **nesneler** — hepsi `x`,`z` alır (metre; +z kameraya doğru, +x sağ). 0. nesne kameranın varsayılan hedefidir.

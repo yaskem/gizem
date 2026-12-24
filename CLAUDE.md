@@ -15,10 +15,17 @@ python3 uret.py <bölüm> --taslak               # düşük çözünürlüklü h
 
 ## Nasıl çalışır
 1. **Senaryo** (`gizem/senarist.py`): bölüm JSON'u yoksa Claude API web araştırmasıyla yazar; `dogrula()` hataları render'dan önce yakalayıp modele geri verir (en çok 4 deneme). Bekleyen konu 3'ün altına inince yeni konu önerir.
-2. **Seslendirme** (`gizem/gemini_ses.py`): Gemini 3.8 Flash TTS. Motor, ses ve ton `ayarlar.json` içinde. Bütün bölüm tek istekte okunur, sonra sahnelere bölünür; Whisper puanı 0,90 altındaysa en çok 3 deneme. Gemini kelime zamanı vermez: aynı metin Piper ile de üretilir (`seslendirme.py`, zamanları bilinir) ve DTW ile Gemini kaydına eşlenir. Ton talimatı yalnız `speechMetadata.style` alanına yazılır; metne yazılırsa sesli okunur. `ses_motoru: "piper"` çevrimdışı yedektir. Kayıtlar `cikti/.onbellek` içinde saklanır.
+2. **Seslendirme** (`gizem/gemini_ses.py`): Gemini 3.8 Flash TTS, ses `Rasalgethi` (kullanıcının seçimi). Ayarlar `ayarlar.json`; sahne tonu bölüm JSON'undaki `ton` alanından gelir ve `speechMetadata.style` içine yazılır (metne yazılırsa sesli okunur). Gemini kelime zamanı vermez: aynı metin yerelde Piper ile üretilir (`seslendirme.py`, zamanları bilinir) ve DTW ile Gemini kaydına eşlenir.
 3. **Kurgu** (`gizem/kurgu.py`): JSON'daki `"kelime"` bağlarını saniyeye çevirir → `cikti/<id>/zaman.json`; görüntüdeki her olaya sesini ekler (`olaylar()`), müzik/ortam/efekti konuşmanın altına çekip −14 LUFS'a miksler.
 4. **Ses sentezi** (`gizem/sentez.py`): bütün efektler, ortam sesleri ve müzik numpy ile sentezlenir.
 5. **Görüntü** (`motor/`): `isle.mjs` başsız Chromium'da Three.js ile kareleri paralel işler. Her kare yalnız zamana bağlıdır; `Math.random`/`Date` KULLANMA, `tohum()` kullan, yoksa işçiler arasında görüntü sıçrar.
+
+## Seslendirme kuralı (kullanıcı talimatı)
+- Her bölüm sahne sahne DEĞİL, **tek Gemini isteğiyle** seslendirilir (istekte sahne başına bir parça vardır, her parçanın kendi tonu olur).
+- Kayıtlar `kayitlar/` içinde saklanır ve git'e girer. **Aynı metin tekrar üretilmez**: aynı metin + ses için, ton değişse bile, kayıtlı dosya kullanılır. Yeniden okutmak ancak kullanıcı isterse, ilgili `.flac` silinerek yapılır.
+- Ücretsiz kota modelde günde 10 istek; otomatik yeniden deneme bu yüzden kapalı. Metni kesinleştirmeden (`dogrula()` → `[]`) seslendirme alma. `ses_dene.py` her ses için bir istek harcar.
+- Tam bölüm isteği birkaç dakika sürebilir. Whisper'ın `(Müzik)` yazması çoğu zaman denetçi hatasıdır; yeni istek atmadan önce kaydı cümle cümle dinlet.
+- `kayitlar/dyatlov-Rasalgethi-yedek.flac`: Dyatlov'un kullanılmayan ikinci okuması.
 
 ## Anahtarlar
 Bulut oturumunda Gemini anahtarı ağ vekilinden otomatik eklenir (`x-goog-api-key`); kullanıcıdan isteme. Başka makinede `GEMINI_API_KEY` ortam değişkeni okunur.
@@ -55,5 +62,4 @@ Bulut oturumunda Gemini anahtarı ağ vekilinden otomatik eklenir (`x-goog-api-k
 - [ ] Depo: kod bir GitHub deposuna konmalı; Actions ancak o zaman her gün çalışır. Depo gizli anahtarları: `ANTHROPIC_API_KEY`, `GEMINI_API_KEY`. Kullanıcının GitHub hesabı Claude'a bağlı değildi; bağlanınca `gizem-fabrikasi` adlı private depo formu yeniden açılmalı.
 - [ ] `senarist.yaz()` ve `konu_oner()` gerçek API çağrısıyla denenmedi (anahtar yoktu); doğrulayıcı ve hazır senaryolu kuyruk yalnız seslendirme başlangıcına kadar denendi.
 - [ ] YouTube/Instagram/TikTok'a otomatik yükleme yok; video ve `paylasim.txt` elle yüklenir.
-- [ ] **Ses seçimi kullanıcıda** (Charon / Algieba / Gacrux). Seçince `ayarlar.json` → `gemini_ses`, sonra Dyatlov yeniden render. Ses seçilmeden render ALMA (kod da engeller). Gemini ile tam bölüm (11 sahne) henüz denenmedi; yalnız ilk 2 sahne denendi.
 - [ ] Çeşitlilik: şehir, iç mekân ve uzay ortamları yok; kuyruktaki bazı konular (Wow! sinyali, dans salgını, Antikythera) bunlara ihtiyaç duyar.

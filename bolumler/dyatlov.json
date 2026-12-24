@@ -115,7 +115,8 @@
      "an": 0,
      "ses": 0.3
     }
-   ]
+   ],
+   "ton": "Urgent, tense hook; tight and quick, stress on 'içeriden'."
   },
   {
    "metin": "Hiçbiri geri dönmedi.",
@@ -162,7 +163,8 @@
      "metin": "Dyatlov Geçidi",
      "an": 0.1
     }
-   ]
+   ],
+   "ton": "Sudden quiet; slow, heavy, final."
   },
   {
    "metin": "Yıl [1959|bin dokuz yüz elli dokuz]. Igor Dyatlov'un ekibi, Ural Dağları'nda, yerlilerin *Ölü* *Dağ* dediği yamaca kamp kurdu.",
@@ -228,7 +230,8 @@
      "alt": "Şubat 1959",
      "an": 0.15
     }
-   ]
+   ],
+   "ton": "Calm, steady scene-setting; ominous weight on 'Ölü Dağ'."
   },
   {
    "metin": "Haftalar sonra çadır bulundu. Botlar, montlar, yiyecekler. Hepsi *içerideydi*.",
@@ -325,7 +328,8 @@
      "kelime": "bulundu",
      "ses": 0.4
     }
-   ]
+   ],
+   "ton": "Puzzled discovery; clipped list, then a lowered, chilling 'içerideydi'."
   },
   {
    "metin": "Kardaki ayak izleri ormana iniyordu. Kimi çoraplıydı, kimi *yalınayak*.",
@@ -408,7 +412,8 @@
      "an": 0,
      "ses": 0.22
     }
-   ]
+   ],
+   "ton": "Hushed and uneasy, following a trail step by step."
   },
   {
    "metin": "İlk iki ceset, bir buçuk kilometre aşağıda, sönmüş bir ateşin yanındaydı.",
@@ -471,7 +476,8 @@
      "son": "Orman",
      "kelime": "bir"
     }
-   ]
+   ],
+   "ton": "Sober, grave, matter-of-fact."
   },
   {
    "metin": "Son dördü ise üç ay sonra, metrelerce karın altından çıktı. Göğüs kafesleri *parçalanmıştı*. Doktor, bunu bir *araba* *kazasının* gücüne benzetti. Ama dışarıda, neredeyse *hiç* yara yoktu.",
@@ -583,7 +589,8 @@
      "kelime": "Ama",
      "ses": 0.4
     }
-   ]
+   ],
+   "ton": "Building dread, tension rising to 'parçalanmıştı'; then lower and disbelieving on the last sentence."
   },
   {
    "metin": "Bazı kıyafetlerde *radyasyon* bile vardı.",
@@ -614,7 +621,8 @@
      0.3
     ]
    },
-   "grafik": []
+   "grafik": [],
+   "ton": "Low, secretive, unsettling revelation."
   },
   {
    "metin": "Sovyet yetkililer dosyayı tek cümleyle kapattı: Karşı konulamaz bir *doğa* *gücü*.",
@@ -679,7 +687,8 @@
      "kelime": "kapattı",
      "guc": 0.7
     }
-   ]
+   ],
+   "ton": "Dry official coldness; deliberate, weighty final phrase."
   },
   {
    "metin": "[2021'de|iki bin yirmi birde] bilim insanları yeni bir açıklama buldu: Gecikmeli bir *çığ*. Kar kütlesi, onlar uyurken üzerlerine çökmüş olabilir.",
@@ -765,7 +774,8 @@
      "kelime": "uyurken",
      "guc": 0.9
     }
-   ]
+   ],
+   "ton": "Focused and explanatory, then accelerating intensity as the avalanche strikes."
   },
   {
    "metin": "Ama kimse *kesin* olarak bilmiyor. Sence onları, bu geceye kaçıran şey neydi?",
@@ -852,7 +862,8 @@
      "kelime": "Sence",
      "ses": 0.4
     }
-   ]
+   ],
+   "ton": "Near-whisper, intimate; slow haunting question that lingers."
   }
  ]
 }

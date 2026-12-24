@@ -40,7 +40,7 @@ def cizelge(ep, hiz=None, deneme=5):
     """Seslendirir ve her sahnenin başlangıç/bitişini belirler."""
     t, S, ses, rapor = 0., [], [], []; hiz = hiz or ep.get('hiz', 1.04); L = [x['metin'] for x in ep['sahneler']]; gem = gemini_ses.ayar()['ses_motoru'] == 'gemini'
     if gem and not gemini_ses.ayar()['gemini_ses']: raise SystemExit("Ses seçilmedi: ayarlar.json içindeki 'gemini_ses' alanını doldur.")
-    sl.hazirla(L, 1.04 if gem else hiz, 1 if gem else deneme); G, rapor = gemini_ses.bolum(L) if gem else (None, [])
+    sl.hazirla(L, 1.04 if gem else hiz, 1 if gem else deneme); G, rapor = gemini_ses.bolum(L, tonlar=[x.get('ton', '') for x in ep['sahneler']], ad=ep['id']) if gem else (None, [])
     for i, s0 in enumerate(ep['sahneler']):
         s = copy.deepcopy(s0); a, W, r = (*G[i], []) if gem else sl.seslendir(s['metin'], hiz, deneme); rapor += r
         on = s.get('on_bosluk', .06 if i == 0 else .14); v0 = t + on; W = [{**w, 'b': w['b'] + v0, 's': w['s'] + v0} for w in W]
@@ -103,6 +103,7 @@ def miks(Z, ses, yol, ep):
     sus = [(s['bas'] + x['an'], s['bas'] + x['an'] + x.get('sure', .8)) for s in Z['sahneler'] for x in s.get('sessizlik', [])]
     mz = se.muzik(Z['sure'], ger, ep.get('muzik_tohum', sum(map(ord, ep['id']))), sus)
     e = np.abs(vo).max(0); w = int(.09 * SR); e = np.convolve(e, np.ones(w) / w, 'same'); duk = np.clip(e / .11, 0, 1); from scipy import signal; duk = signal.sosfiltfilt(signal.butter(1, 3.5, fs=SR, output='sos'), duk).clip(0, 1)
+    vr = 20 * np.log10(np.sqrt((vo ** 2).mean()) + 1e-9); yt = 10 ** ((vr + 15.4) / 20); mz, amb, fx = mz * yt, amb * yt, fx * yt  # yatak, konuşmanın gerçek seviyesine göre
     y = vo * 1.0 + mz * .5 * (1 - .5 * duk) + amb * .8 * (1 - .5 * duk) + fx * .72 * (1 - .28 * duk)
     y = np.tanh(y * .95); y = np.clip(y, -1, 1)
     ham = y.T.astype('<f4').tobytes(); G = ['ffmpeg', '-y', '-hide_banner', '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-i', '-']

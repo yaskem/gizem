@@ -1,6 +1,6 @@
 {
  "ses_motoru": "gemini",
  "gemini_model": "gemini-3.8-flash-tts",
- "gemini_ses": null,
- "gemini_ton": "Calm, mysterious documentary narrator. Low, intimate, restrained voice with quiet tension; measured, unhurried pace, short meaningful pauses between sentences. Never theatrical, cheerful or salesy. Natural native Turkish (Istanbul) pronunciation."
+ "gemini_ses": "Rasalgethi",
+ "gemini_ton": "Mysterious true-story documentary narrator for a fast-paced 60-second vertical video. Same narrator throughout: low, close, restrained voice, natural native Istanbul Turkish. Brisk forward momentum, brief pauses, clear emphasis on key words; never theatrical or cheerful."
 }

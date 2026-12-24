@@ -34,7 +34,7 @@ def _yukle():
         w = glob.glob(f'{KOK}/modeller/whisper/*encoder.int8.onnx')
         if w:  # telaffuz kalite kontrolü (isteğe bağlı)
             import sherpa_onnx; o = w[0].replace('encoder.int8.onnx', '')
-            _asr = sherpa_onnx.OfflineRecognizer.from_whisper(encoder=w[0], decoder=o + 'decoder.int8.onnx', tokens=o + 'tokens.txt', language='tr', num_threads=1)
+            _asr = sherpa_onnx.OfflineRecognizer.from_whisper(encoder=w[0], decoder=o + 'decoder.int8.onnx', tokens=o + 'tokens.txt', language='tr', num_threads=1 if multiprocessing.parent_process() else 4)
     return _ses
 
 def dinle(a, sr):

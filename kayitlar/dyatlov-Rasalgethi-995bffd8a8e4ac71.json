@@ -1,0 +1,51 @@
+{
+ "ses": "Rasalgethi",
+ "model": "gemini-3.8-flash-tts",
+ "ton": "Mysterious true-story documentary narrator for a fast-paced 60-second vertical video. Same narrator throughout: low, close, restrained voice, natural native Istanbul Turkish. Brisk forward momentum, brief pauses, clear emphasis on key words; never theatrical or cheerful.",
+ "sahneler": [
+  {
+   "metin": "Dokuz deneyimli dağcı, gece yarısı çadırlarını içeriden kesip, yarı çıplak karanlığa kaçtı.",
+   "ton": "Urgent, tense hook; tight and quick, stress on 'içeriden'."
+  },
+  {
+   "metin": "Hiçbiri geri dönmedi.",
+   "ton": "Sudden quiet; slow, heavy, final."
+  },
+  {
+   "metin": "Yıl bin dokuz yüz elli dokuz. Igor Dyatlov'un ekibi, Ural Dağları'nda, yerlilerin Ölü Dağ dediği yamaca kamp kurdu.",
+   "ton": "Calm, steady scene-setting; ominous weight on 'Ölü Dağ'."
+  },
+  {
+   "metin": "Haftalar sonra çadır bulundu. Botlar, montlar, yiyecekler. Hepsi içerideydi.",
+   "ton": "Puzzled discovery; clipped list, then a lowered, chilling 'içerideydi'."
+  },
+  {
+   "metin": "Kardaki ayak izleri ormana iniyordu. Kimi çoraplıydı, kimi yalınayak.",
+   "ton": "Hushed and uneasy, following a trail step by step."
+  },
+  {
+   "metin": "İlk iki ceset, bir buçuk kilometre aşağıda, sönmüş bir ateşin yanındaydı.",
+   "ton": "Sober, grave, matter-of-fact."
+  },
+  {
+   "metin": "Son dördü ise üç ay sonra, metrelerce karın altından çıktı. Göğüs kafesleri parçalanmıştı. Doktor, bunu bir araba kazasının gücüne benzetti. Ama dışarıda, neredeyse hiç yara yoktu.",
+   "ton": "Building dread, tension rising to 'parçalanmıştı'; then lower and disbelieving on the last sentence."
+  },
+  {
+   "metin": "Bazı kıyafetlerde radyasyon bile vardı.",
+   "ton": "Low, secretive, unsettling revelation."
+  },
+  {
+   "metin": "Sovyet yetkililer dosyayı tek cümleyle kapattı: Karşı konulamaz bir doğa gücü.",
+   "ton": "Dry official coldness; deliberate, weighty final phrase."
+  },
+  {
+   "metin": "iki bin yirmi birde bilim insanları yeni bir açıklama buldu: Gecikmeli bir çığ. Kar kütlesi, onlar uyurken üzerlerine çökmüş olabilir.",
+   "ton": "Focused and explanatory, then accelerating intensity as the avalanche strikes."
+  },
+  {
+   "metin": "Ama kimse kesin olarak bilmiyor. Sence onları, bu geceye kaçıran şey neydi?",
+   "ton": "Near-whisper, intimate; slow haunting question that lingers."
+  }
+ ]
+}
