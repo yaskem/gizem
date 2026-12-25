@@ -58,7 +58,7 @@ Bulut oturumunda Gemini anahtarı ağ vekilinden otomatik eklenir (`x-goog-api-k
 - Yeni nesne = `nesneler.js` içindeki `N`'e fabrika fonksiyonu (`merkez` + `gun(lt,T0,cam)` döner) + sesi `kurgu.olaylar()` + `KATALOG.md` satırı.
 
 ## Kalan işler
-- [ ] Flannan Adası: senaryo hazır ve doğrulandı, kullanıcının isteğiyle render'ı bekletiliyor. Onay gelince `python3 uret.py --siradaki`.
+- [x] Flannan Adası render edildi (57 sn, Rasalgethi, tek istek).
 - [ ] Depo: kod bir GitHub deposuna konmalı; Actions ancak o zaman her gün çalışır. Depo gizli anahtarları: `ANTHROPIC_API_KEY`, `GEMINI_API_KEY`. Kullanıcının GitHub hesabı Claude'a bağlı değildi; bağlanınca `gizem-fabrikasi` adlı private depo formu yeniden açılmalı.
 - [ ] `senarist.yaz()` ve `konu_oner()` gerçek API çağrısıyla denenmedi (anahtar yoktu); doğrulayıcı ve hazır senaryolu kuyruk yalnız seslendirme başlangıcına kadar denendi.
 - [ ] YouTube/Instagram/TikTok'a otomatik yükleme yok; video ve `paylasim.txt` elle yüklenir.
