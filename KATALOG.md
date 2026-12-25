@@ -14,7 +14,7 @@ Her nesne/kamera/grafik/sfx öğesinde an, saniye yerine **kelimeye** bağlanır
 
 `ton`: anlatıcının o sahnedeki okuma biçimi, kısa İngilizce tarif (ör. "Near-whisper, haunting question."). Her sahnede ver; akışla birlikte değişsin.
 
-**ortam** `{tip, zaman}` — tip: kar_dagi (`egim`, `agac`: sayı), orman (`kar`:0/1, `acik`: açıklık yarıçapı), okyanus (`dalga` 0.5-2), col, harita (`deniz`:true, `tohum`, `renk`), masa, bosluk (`renk`). zaman: gece | firtina | safak | gunduz | kizil (masa/bosluk/harita'da gerekmez). `sis`: çarpan.
+**ortam** `{tip, zaman}` — tip: kar_dagi (`egim`, `agac`: sayı), orman (`kar`:0/1, `acik`: açıklık yarıçapı, `agac`:0 = ağaçsız kır/ada), okyanus (`dalga` 0.5-2), col, harita (`deniz`:true, `tohum`, `renk`), masa, bosluk (`renk`). zaman: gece | firtina | safak | gunduz | kizil (masa/bosluk/harita'da gerekmez). `sis`: çarpan.
 
 **nesneler** — hepsi `x`,`z` alır (metre; +z kameraya doğru, +x sağ). 0. nesne kameranın varsayılan hedefidir.
 - cadir: don(rad), isik 0-1, yirtik + kelime (yırtılma anı), cokmus, gomulu, ezilme:{kelime}
@@ -22,9 +22,9 @@ Her nesne/kamera/grafik/sfx öğesinde an, saniye yerine **kelimeye** bağlanır
 - ayak_izi: yollar, uzunluk, yon, yalin, canli (ilerleyerek belirir), hiz, parla
 - agac (dev ağaç; boy) · ates (sonuk) · isik_sutunu: noktalar [[x,z],...] · esyalar (bot, çanta, konserve) · cig (kelime) · ev (sonuk; kelime=ışık söner) · siluet (kelime, boy)
 - kaburga (hologram göğüs kafesi; kelime=kırılma), radyasyon, soru → `bosluk` ortamında
-- dosya → `masa` ortamında: baslik, satirlar [≤4], fotolar [≤3 alt yazı], damga (kelime=vuruş). kamera "tepeden", yukseklik [10,8]
+- dosya → `masa` ortamında: baslik, satirlar [≤4], fotolar [≤3 alt yazı], kisi [her fotoğraftaki kişi sayısı], damga (kelime=vuruş). kamera "tepeden", yukseklik [10,8]
 - rota → `harita` ortamında: noktalar [{x,z (-12..12), ad?, kelime?}], bitis_kelime. kamera "dron", mesafe [19,10], yukseklik [16,7]
-- deniz_feneri (h≈18 m; kelime=ışık söner) · gemi (hiz, don, yelkensiz, sonuk, bat) → okyanus · ucak (yukseklik, hiz, dus + kelime)
+- deniz_feneri (h≈18 m; kelime=ışık söner) · gemi (hiz, don, yelkensiz, buhar:true = bacalı buharlı gemi, sonuk, bat) → okyanus · ucak (yukseklik, hiz, dus + kelime)
 
 **kamera** — tek nesne veya kelimeyle kesmeli liste (liste önerilir: 2,5-4 sn'de bir kesme). tip: yaklas, uzaklas, yorunge, dron, alcak, tepeden, yakin, takip. İsteğe bağlı: hedef (nesne sırası ya da [x,y,z]), aci [°,°], mesafe [m,m], yukseklik [m,m], kaydir [x,y,z], fov. Dikey kadraj dardır: çadır/insan 6-14 m, ev 12-18 m, gemi 24-34 m, fener 34-48 m, uçak 18-28 m.
 
