@@ -15,7 +15,7 @@ python3 uret.py <bölüm> --taslak               # düşük çözünürlüklü h
 
 ## Nasıl çalışır
 1. **Senaryo** (`gizem/senarist.py`): bölüm JSON'u yoksa Claude API web araştırmasıyla yazar; `dogrula()` hataları render'dan önce yakalayıp modele geri verir (en çok 4 deneme). Bekleyen konu 3'ün altına inince yeni konu önerir.
-2. **Seslendirme** (`gizem/gemini_ses.py`): Gemini 3.8 Flash TTS, ses `Rasalgethi` (kullanıcının seçimi). Ayarlar `ayarlar.json`; sahne tonu bölüm JSON'undaki `ton` alanından gelir ve `speechMetadata.style` içine yazılır (metne yazılırsa sesli okunur). Gemini kelime zamanı vermez: aynı metin yerelde Piper ile üretilir (`seslendirme.py`, zamanları bilinir) ve DTW ile Gemini kaydına eşlenir.
+2. **Seslendirme** (`gizem/gemini_ses.py`): Gemini 3.8 Flash TTS, varsayılan ses `Umbriel`, bölüm JSON'undaki `ses` alanı bunu ezer. Ayarlar `ayarlar.json`; sahne tonu bölüm JSON'undaki `ton` alanından gelir ve `speechMetadata.style` içine yazılır (metne yazılırsa sesli okunur). Gemini kelime zamanı vermez: aynı metin yerelde Piper ile üretilir (`seslendirme.py`, zamanları bilinir) ve DTW ile Gemini kaydına eşlenir.
 3. **Kurgu** (`gizem/kurgu.py`): JSON'daki `"kelime"` bağlarını saniyeye çevirir → `cikti/<id>/zaman.json`; görüntüdeki her olaya sesini ekler (`olaylar()`), müzik/ortam/efekti konuşmanın altına çekip −14 LUFS'a miksler.
 4. **Ses sentezi** (`gizem/sentez.py`): bütün efektler, ortam sesleri ve müzik numpy ile sentezlenir.
 5. **Görüntü** (`motor/`): `isle.mjs` başsız Chromium'da Three.js ile kareleri paralel işler. Her kare yalnız zamana bağlıdır; `Math.random`/`Date` KULLANMA, `tohum()` kullan, yoksa işçiler arasında görüntü sıçrar.
@@ -64,5 +64,6 @@ Bulut oturumunda Gemini anahtarı ağ vekilinden otomatik eklenir (`x-goog-api-k
 - [ ] YouTube/Instagram/TikTok'a otomatik yükleme yok; video ve `paylasim.txt` elle yüklenir.
 - [ ] Çeşitlilik: şehir, iç mekân ve uzay ortamları yok; kuyruktaki bazı konular (Wow! sinyali, dans salgını, Antikythera) bunlara ihtiyaç duyar.
 
-## Devam eden
-- D.B. Cooper: metin taslağı `bolumler/taslak/db-cooper.json` (yalnız metin ve ton; sahneler kurulmadı). Kullanıcının ses ve metin onayı bekleniyor, onaysız seslendirme/render alma. `gemini_ton` daha fısıltılı ve gizemli yapıldı.
+## Ses seçimi
+- Yeni bölümlerin sesi `Umbriel` (kullanıcının seçimi): doğal, sıcak, hafif meraklı ton. Fısıltılı/aşırı gizemli ton İSTENMİYOR. Dyatlov ve Flannan JSON'undaki `ses: Rasalgethi` kalsın, yoksa kayıtları yeniden üretilir.
+- D.B. Cooper seslendirildi (tek istek, 51 sn).

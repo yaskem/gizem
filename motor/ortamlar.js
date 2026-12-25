@@ -72,7 +72,7 @@ const K={
  orman(S,Z,o){const kr=o.kar??1;const H=(x,z)=>fbm(x*.08,z*.08,4)*2.4-1.2+fbm(x*.6,z*.6,2)*.18;
   S.add(arazi(H,{renk:kr?[0xd5e2f0,0xa9bdd6]:[0x2a2a1e,0x171c12],parilti:kr}));if(kr)daglar(S,[0xc9d7ea,0x2a3345]);
   if(o.agac!==0)orman(S,H,{n:o.agac??300,kar:kr?.75:-.1,ic:o.acik??7,dis:56});
-  const P=parcacik(kr?{n:1700,hiz:[-.8,-1.1,.3],boy:.05}:{n:500,hiz:[.2,.12,.1],boy:.03,opak:.5,renk:0xffe0a0});S.add(P);
+  const P=parcacik(o.yagmur?{n:3500,hiz:[-3,-17,1],boy:.035,salin:0,opak:.45,renk:0xaac4dd}:kr?{n:1700,hiz:[-.8,-1.1,.3],boy:.05}:{n:500,hiz:[.2,.12,.1],boy:.03,opak:.5,renk:0xffe0a0});S.add(P);
   const s=sisler(S,H,{opak:kr?.12:.2,renk:Z.isik,hiz:-.8,yuk:.9});return{H,gun:t=>{P.guncelle(t);s(t)}}},
  okyanus(S,Z,o){const siddet=o.dalga??1;const D=[[1,.25,.055,1.1,.9],[.6,-.8,.11,1.5,.5],[-.3,.9,.2,2.1,.24],[.9,.6,.37,2.7,.12]];
   const H=(x,z,t=0)=>{let h=0;for(const[a,b,k,w,A]of D)h+=Math.sin((x*a+z*b)*k*2.2+t*w)*A*siddet;return h};

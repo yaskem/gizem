@@ -1,0 +1,671 @@
+{
+ "id": "db-cooper",
+ "baslik": "Uçaktan Atladı ve Yok Oldu… D.B. Cooper",
+ "aciklama": "1971'de takım elbiseli bir yolcu uçak kaçırdı, fidyeyi aldı ve gece paraşütle atlayıp kayboldu. Sence kurtuldu mu?",
+ "etiketler": [
+  "dbcooper",
+  "gizem",
+  "gizemliolaylar",
+  "çözülemeyen",
+  "uçak",
+  "shorts",
+  "keşfet"
+ ],
+ "kaynaklar": [
+  "https://www.fbi.gov/history/cases-and-criminals/db-cooper-hijacking",
+  "https://www.history.com/articles/who-was-d-b-cooper",
+  "https://en.wikipedia.org/wiki/D._B._Cooper"
+ ],
+ "kapak_an": 1.2,
+ "ses": "Umbriel",
+ "sahneler": [
+  {
+   "metin": "Bir adam uçak kaçırdı, gece karanlığında atladı ve *yok* oldu.",
+   "ton": "Strong, intriguing hook, brisk; clear stress on 'yok oldu'.",
+   "ortam": {
+    "tip": "orman",
+    "zaman": "firtina",
+    "kar": 0,
+    "yagmur": true
+   },
+   "gerilim": 0.8,
+   "nesneler": [
+    {
+     "tip": "ucak",
+     "yukseklik": 17,
+     "hiz": 1.2,
+     "z": -6
+    },
+    {
+     "tip": "parasut",
+     "kelime": "atladı",
+     "yukseklik": 13,
+     "z": 4
+    }
+   ],
+   "kamera": [
+    {
+     "tip": "yaklas",
+     "aci": [
+      -24,
+      -14
+     ],
+     "mesafe": [
+      26,
+      21
+     ],
+     "yukseklik": [
+      1,
+      0
+     ]
+    },
+    {
+     "tip": "takip",
+     "kelime": "atladı",
+     "hedef": 1,
+     "aci": [
+      18,
+      8
+     ],
+     "mesafe": [
+      17,
+      14.5
+     ],
+     "yukseklik": [
+      -1,
+      -1.5
+     ],
+     "kaydir": [
+      0,
+      -1.6,
+      0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "tip": "savrulma",
+     "kelime": "atladı",
+     "ses": 0.6
+    }
+   ],
+   "sarsinti": [
+    {
+     "kelime": "atladı",
+     "guc": 0.8
+    }
+   ],
+   "poz": 1.6
+  },
+  {
+   "metin": "Yarım asır geçti. Onun gerçekte *kim* olduğunu hâlâ kimse bilmiyor.",
+   "ton": "Curious, conversational.",
+   "ortam": {
+    "tip": "orman",
+    "zaman": "firtina",
+    "kar": 0,
+    "yagmur": true
+   },
+   "gecis": "flas",
+   "gerilim": 0.5,
+   "nesneler": [
+    {
+     "tip": "siluet",
+     "boy": 1.15
+    }
+   ],
+   "kamera": [
+    {
+     "tip": "yaklas",
+     "aci": [
+      -12,
+      4
+     ],
+     "mesafe": [
+      9,
+      6
+     ],
+     "yukseklik": [
+      0.6,
+      0.3
+     ]
+    }
+   ],
+   "grafik": [
+    {
+     "tip": "baslik",
+     "metin": "D.B. COOPER",
+     "kelime": "Onun"
+    }
+   ],
+   "poz": 1.2
+  },
+  {
+   "metin": "Yıl [1971|bin dokuz yüz yetmiş bir], Amerika. Takım elbiseli, sakin bir yolcu, Dan Cooper adıyla tek yön bilet aldı.",
+   "ton": "Relaxed scene-setting, quick and clear.",
+   "ortam": {
+    "tip": "masa"
+   },
+   "gecis": "zoom",
+   "gerilim": 0.35,
+   "nesneler": [
+    {
+     "tip": "dosya",
+     "baslik": "UÇAK BİLETİ",
+     "satirlar": [
+      "Yolcu: Dan Cooper",
+      "Portland - Seattle",
+      "24 Kasım 1971"
+     ],
+     "fotolar": [
+      "Yolcu"
+     ],
+     "kisi": [
+      1
+     ],
+     "damga": "TEK YÖN",
+     "kelime": "tek"
+    }
+   ],
+   "kamera": [
+    {
+     "tip": "tepeden",
+     "aci": [
+      -14,
+      2
+     ],
+     "mesafe": [
+      4,
+      3
+     ],
+     "yukseklik": [
+      10.5,
+      8.8
+     ]
+    },
+    {
+     "tip": "tepeden",
+     "aci": [
+      8,
+      14
+     ],
+     "mesafe": [
+      4,
+      3
+     ],
+     "yukseklik": [
+      8,
+      7
+     ],
+     "kelime": "Dan"
+    }
+   ]
+  },
+  {
+   "metin": "Uçak havalanınca hostese bir *not* uzattı. Çantasında *bomba* olduğunu söylüyordu.",
+   "ton": "Interest rising; calm but striking on 'bomba'.",
+   "ortam": {
+    "tip": "masa"
+   },
+   "gecis": "savrul",
+   "gerilim": 0.65,
+   "nesneler": [
+    {
+     "tip": "evrak_cantasi",
+     "kelime": "not"
+    }
+   ],
+   "kamera": [
+    {
+     "tip": "tepeden",
+     "aci": [
+      -10,
+      6
+     ],
+     "mesafe": [
+      4,
+      3
+     ],
+     "yukseklik": [
+      9.5,
+      8
+     ]
+    },
+    {
+     "tip": "tepeden",
+     "aci": [
+      6,
+      12
+     ],
+     "mesafe": [
+      2.6,
+      2.2
+     ],
+     "yukseklik": [
+      6.6,
+      5.8
+     ],
+     "kelime": "bomba"
+    }
+   ],
+   "sfx": [
+    {
+     "tip": "kalp",
+     "kelime": "Çantasında",
+     "ses": 0.4
+    }
+   ],
+   "sarsinti": [
+    {
+     "kelime": "bomba",
+     "guc": 0.8
+    }
+   ]
+  },
+  {
+   "metin": "İki yüz bin dolar ve dört *paraşüt* istedi. Parayı alınca, yolcuları serbest bıraktı.",
+   "ton": "Matter-of-fact, slightly amazed.",
+   "ortam": {
+    "tip": "masa"
+   },
+   "gecis": "kes",
+   "gerilim": 0.5,
+   "nesneler": [
+    {
+     "tip": "banknot",
+     "adet": 18
+    }
+   ],
+   "kamera": [
+    {
+     "tip": "tepeden",
+     "aci": [
+      -10,
+      6
+     ],
+     "mesafe": [
+      4,
+      3
+     ],
+     "yukseklik": [
+      9.5,
+      8
+     ]
+    },
+    {
+     "tip": "tepeden",
+     "aci": [
+      16,
+      26
+     ],
+     "mesafe": [
+      4.4,
+      4
+     ],
+     "yukseklik": [
+      7.4,
+      6.4
+     ],
+     "kelime": "Parayı"
+    }
+   ],
+   "grafik": [
+    {
+     "tip": "sayi",
+     "deger": 200000,
+     "basla": 0,
+     "birim": "$",
+     "alt": "fidye",
+     "boy": 250,
+     "an": 0.1,
+     "bitis_kelime": "Parayı"
+    }
+   ]
+  },
+  {
+   "metin": "Sonra uçak yeniden havalandı. Akşam sekizi biraz geçe, arka merdivenden yağmurun içine *atladı*.",
+   "ton": "Pace and energy building to a crisp 'atladı'.",
+   "ortam": {
+    "tip": "orman",
+    "zaman": "firtina",
+    "kar": 0,
+    "yagmur": true
+   },
+   "gecis": "savrul",
+   "gerilim": 0.85,
+   "nesneler": [
+    {
+     "tip": "ucak",
+     "yukseklik": 17,
+     "hiz": 1.2,
+     "z": -6
+    },
+    {
+     "tip": "parasut",
+     "kelime": "atladı",
+     "yukseklik": 13,
+     "z": 4
+    }
+   ],
+   "kamera": [
+    {
+     "tip": "yorunge",
+     "aci": [
+      -60,
+      -35
+     ],
+     "mesafe": [
+      25,
+      22
+     ],
+     "yukseklik": [
+      3,
+      1
+     ]
+    },
+    {
+     "tip": "alcak",
+     "kelime": "arka",
+     "aci": [
+      30,
+      18
+     ],
+     "mesafe": [
+      22,
+      19
+     ],
+     "yukseklik": [
+      -4,
+      -3
+     ]
+    },
+    {
+     "tip": "takip",
+     "kelime": "atladı",
+     "hedef": 1,
+     "aci": [
+      -16,
+      -6
+     ],
+     "mesafe": [
+      17,
+      14.5
+     ],
+     "yukseklik": [
+      1.5,
+      0.5
+     ],
+     "kaydir": [
+      0,
+      -1.6,
+      0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "tip": "yukselis",
+     "kelime": "atladı",
+     "ses": 0.5
+    }
+   ],
+   "sarsinti": [
+    {
+     "kelime": "atladı",
+     "guc": 1
+    }
+   ],
+   "bosluk": 0.5,
+   "poz": 1.6
+  },
+  {
+   "metin": "Geride, siyah *kravatını* bırakmıştı.",
+   "ton": "Light, curious detail.",
+   "ortam": {
+    "tip": "masa"
+   },
+   "gecis": "flas",
+   "gerilim": 0.4,
+   "nesneler": [
+    {
+     "tip": "kravat"
+    }
+   ],
+   "kamera": {
+    "tip": "tepeden",
+    "aci": [
+     -10,
+     10
+    ],
+    "mesafe": [
+     4,
+     3
+    ],
+    "yukseklik": [
+     9,
+     7.2
+    ]
+   }
+  },
+  {
+   "metin": "Ormanlar karış karış arandı. Ne paraşütü bulundu, ne de *kendisi*.",
+   "ton": "Steady, a little puzzled.",
+   "ortam": {
+    "tip": "orman",
+    "zaman": "safak",
+    "kar": 0,
+    "acik": 9
+   },
+   "gecis": "savrul",
+   "gerilim": 0.45,
+   "nesneler": [
+    {
+     "tip": "kisiler",
+     "adet": 4,
+     "poz": "yuru",
+     "yon": 170,
+     "dizilis": "yan",
+     "fener": true
+    }
+   ],
+   "kamera": [
+    {
+     "tip": "dron",
+     "aci": [
+      -24,
+      -6
+     ],
+     "mesafe": [
+      16,
+      12
+     ],
+     "yukseklik": [
+      7,
+      4
+     ]
+    },
+    {
+     "tip": "takip",
+     "kelime": "Ne",
+     "aci": [
+      14,
+      24
+     ],
+     "mesafe": [
+      9,
+      7.5
+     ],
+     "yukseklik": [
+      1,
+      0.6
+     ]
+    }
+   ],
+   "grafik": [
+    {
+     "tip": "etiketler",
+     "liste": [
+      {
+       "metin": "Paraşüt",
+       "kelime": "paraşütü"
+      },
+      {
+       "metin": "Cooper",
+       "kelime": "kendisi"
+      }
+     ],
+     "kelime": "paraşütü"
+    }
+   ]
+  },
+  {
+   "metin": "[1980|Bin dokuz yüz seksen]'de bir çocuk, nehir kıyısında, kuma gömülü çürümüş banknotlar buldu. Seri numaraları fidyeyle *aynıydı*.",
+   "ton": "Lively surprise at the discovery.",
+   "ortam": {
+    "tip": "col",
+    "zaman": "gunduz"
+   },
+   "gecis": "zoom",
+   "gerilim": 0.55,
+   "nesneler": [
+    {
+     "tip": "banknot",
+     "eski": true,
+     "adet": 16
+    }
+   ],
+   "kamera": [
+    {
+     "tip": "yaklas",
+     "aci": [
+      -20,
+      -6
+     ],
+     "mesafe": [
+      9,
+      6.5
+     ],
+     "yukseklik": [
+      4,
+      3
+     ]
+    },
+    {
+     "tip": "tepeden",
+     "aci": [
+      8,
+      16
+     ],
+     "mesafe": [
+      3,
+      2.6
+     ],
+     "yukseklik": [
+      6.5,
+      5.2
+     ],
+     "kelime": "Seri"
+    }
+   ],
+   "grafik": [
+    {
+     "tip": "konum",
+     "metin": "Columbia Nehri",
+     "alt": "1980",
+     "an": 0.15,
+     "bitis_kelime": "Seri"
+    },
+    {
+     "tip": "damga",
+     "metin": "EŞLEŞTİ",
+     "kelime": "aynıydı"
+    }
+   ]
+  },
+  {
+   "metin": "FBI, kırk beş yıl sonra aramayı bıraktı. Sence o gece kurtuldu mu, yoksa orman onu hâlâ *saklıyor* mu?",
+   "ton": "Plain first sentence, then a direct, inviting question to the viewer.",
+   "ortam": {
+    "tip": "orman",
+    "zaman": "firtina",
+    "kar": 0,
+    "yagmur": true
+   },
+   "gecis": "parazit",
+   "gerilim": 0.85,
+   "bosluk": 0.5,
+   "nesneler": [
+    {
+     "tip": "siluet",
+     "kelime": "kurtuldu",
+     "boy": 1.15
+    },
+    {
+     "tip": "parasut",
+     "yukseklik": 11,
+     "an": 0,
+     "z": -8
+    }
+   ],
+   "kamera": [
+    {
+     "tip": "takip",
+     "hedef": 1,
+     "aci": [
+      10,
+      4
+     ],
+     "mesafe": [
+      17,
+      14.5
+     ],
+     "yukseklik": [
+      -1,
+      -1
+     ],
+     "kaydir": [
+      0,
+      -1.6,
+      0
+     ]
+    },
+    {
+     "tip": "yaklas",
+     "kelime": "Sence",
+     "hedef": 0,
+     "aci": [
+      -10,
+      4
+     ],
+     "mesafe": [
+      11,
+      6
+     ],
+     "yukseklik": [
+      1,
+      0.4
+     ]
+    }
+   ],
+   "grafik": [
+    {
+     "tip": "sayi",
+     "deger": 45,
+     "basla": 0,
+     "alt": "yıllık soruşturma",
+     "boy": 280,
+     "an": 0.2,
+     "bitis_kelime": "Sence"
+    }
+   ],
+   "sfx": [
+    {
+     "tip": "kalp",
+     "kelime": "Sence",
+     "ses": 0.4
+    }
+   ],
+   "poz": 1.6
+  }
+ ]
+}

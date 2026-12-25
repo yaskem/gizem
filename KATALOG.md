@@ -1,5 +1,5 @@
 # Bölüm JSON kataloğu
-Bir bölüm = `bolumler/<id>.json`. Üst alanlar: `id` (küçük harf, tire), `baslik` (≤70 karakter), `aciklama`, `etiketler` [5-8], `kaynaklar` [url, en az 2], `kapak_an` (sn), `sahneler` [8-12].
+Bir bölüm = `bolumler/<id>.json`. Üst alanlar: `id` (küçük harf, tire), `baslik` (≤70 karakter), `aciklama`, `etiketler` [5-8], `kaynaklar` [url, en az 2], `kapak_an` (sn), `ses` (isteğe bağlı Gemini sesi; yoksa ayarlar.json), `sahneler` [8-12].
 
 ## Anlatım (`metin`)
 - Toplam 115-140 kelime (≈60 sn). Kısa, vurucu, konuşma dili cümleler. İlk cümle ≤14 kelime ve en çarpıcı gerçek. Kapanış: izleyiciye soru; mümkünse ilk cümleye dönen döngü.
@@ -14,13 +14,14 @@ Her nesne/kamera/grafik/sfx öğesinde an, saniye yerine **kelimeye** bağlanır
 
 `ton`: anlatıcının o sahnedeki okuma biçimi, kısa İngilizce tarif (ör. "Near-whisper, haunting question."). Her sahnede ver; akışla birlikte değişsin.
 
-**ortam** `{tip, zaman}` — tip: kar_dagi (`egim`, `agac`: sayı), orman (`kar`:0/1, `acik`: açıklık yarıçapı, `agac`:0 = ağaçsız kır/ada), okyanus (`dalga` 0.5-2), col, harita (`deniz`:true, `tohum`, `renk`), masa, bosluk (`renk`). zaman: gece | firtina | safak | gunduz | kizil (masa/bosluk/harita'da gerekmez). `sis`: çarpan.
+**ortam** `{tip, zaman}` — tip: kar_dagi (`egim`, `agac`: sayı), orman (`kar`:0/1, `acik`: açıklık yarıçapı, `agac`:0 = ağaçsız kır/ada, `yagmur`:true), okyanus (`dalga` 0.5-2), col, harita (`deniz`:true, `tohum`, `renk`), masa, bosluk (`renk`). zaman: gece | firtina | safak | gunduz | kizil (masa/bosluk/harita'da gerekmez). `sis`: çarpan.
 
 **nesneler** — hepsi `x`,`z` alır (metre; +z kameraya doğru, +x sağ). 0. nesne kameranın varsayılan hedefidir.
 - cadir: don(rad), isik 0-1, yirtik + kelime (yırtılma anı), cokmus, gomulu, ezilme:{kelime}
 - kisiler: adet, poz dur|yuru|kos|otur, yon(derece, 0=kameraya), dizilis sira|yan|halka|dagınık, canta, yalin (ince giyimli), fener, gizli (kelime anında belirir)
 - ayak_izi: yollar, uzunluk, yon, yalin, canli (ilerleyerek belirir), hiz, parla
 - agac (dev ağaç; boy) · ates (sonuk) · isik_sutunu: noktalar [[x,z],...] · esyalar (bot, çanta, konserve) · cig (kelime) · ev (sonuk; kelime=ışık söner) · siluet (kelime, boy)
+- parasut (yukseklik; kelime=atlayış anı, iner) · kravat, evrak_cantasi (not [satırlar], kelime=not düşer), banknot (adet; deste) → `masa` ortamında, kamera "tepeden" · banknot eski:true → `col` ortamında kuma saçılmış çürük para
 - kaburga (hologram göğüs kafesi; kelime=kırılma), radyasyon, soru → `bosluk` ortamında
 - dosya → `masa` ortamında: baslik, satirlar [≤4], fotolar [≤3 alt yazı], kisi [her fotoğraftaki kişi sayısı], damga (kelime=vuruş). kamera "tepeden", yukseklik [10,8]
 - rota → `harita` ortamında: noktalar [{x,z (-12..12), ad?, kelime?}], bitis_kelime. kamera "dron", mesafe [19,10], yukseklik [16,7]

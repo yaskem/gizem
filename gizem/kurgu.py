@@ -40,7 +40,7 @@ def cizelge(ep, hiz=None, deneme=5):
     """Seslendirir ve her sahnenin başlangıç/bitişini belirler."""
     t, S, ses, rapor = 0., [], [], []; hiz = hiz or ep.get('hiz', 1.04); L = [x['metin'] for x in ep['sahneler']]; gem = gemini_ses.ayar()['ses_motoru'] == 'gemini'
     if gem and not gemini_ses.ayar()['gemini_ses']: raise SystemExit("Ses seçilmedi: ayarlar.json içindeki 'gemini_ses' alanını doldur.")
-    sl.hazirla(L, 1.04 if gem else hiz, 1 if gem else deneme); G, rapor = gemini_ses.bolum(L, tonlar=[x.get('ton', '') for x in ep['sahneler']], ad=ep['id']) if gem else (None, [])
+    sl.hazirla(L, 1.04 if gem else hiz, 1 if gem else deneme); G, rapor = gemini_ses.bolum(L, ep.get('ses'), tonlar=[x.get('ton', '') for x in ep['sahneler']], ad=ep['id']) if gem else (None, [])
     for i, s0 in enumerate(ep['sahneler']):
         s = copy.deepcopy(s0); a, W, r = (*G[i], []) if gem else sl.seslendir(s['metin'], hiz, deneme); rapor += r
         on = s.get('on_bosluk', .06 if i == 0 else .14); v0 = t + on; W = [{**w, 'b': w['b'] + v0, 's': w['s'] + v0} for w in W]
