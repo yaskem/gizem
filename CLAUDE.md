@@ -65,11 +65,12 @@ Bulut oturumunda Gemini anahtarı ağ vekilinden otomatik eklenir (`x-goog-api-k
 - [ ] Çeşitlilik: şehir, iç mekân ve uzay ortamları yok; kuyruktaki bazı konular (Wow! sinyali, dans salgını, Antikythera) bunlara ihtiyaç duyar.
 
 ## Ses seçimi
-- Yeni bölümlerin sesi `Umbriel` (kullanıcının seçimi): doğal, sıcak, hafif meraklı ton. Fısıltılı/aşırı gizemli ton İSTENMİYOR. Dyatlov ve Flannan JSON'undaki `ses: Rasalgethi` kalsın, yoksa kayıtları yeniden üretilir.
+- Yeni bölümlerin sesi `Umbriel` (kullanıcının seçimi): doğal, sıcak, hafif meraklı ton. Fısıltılı/aşırı gizemli ton İSTENMİYOR. Ton çok az gizemli olabilir. Dyatlov ve Flannan da artık Umbriel; eski Rasalgethi kayıtları kullanılmıyor.
 - D.B. Cooper seslendirildi (tek istek, 51 sn).
 
-## Metin onayı
-- Kullanıcı Dyatlov ve Flannan metinlerini kopuk ve anlatım bozuk buldu. Yeni metinler onay bekliyor; onaysız seslendirme/render alma. Yazarken `KATALOG.md` "Hikâye bağı" ve "Dil" maddelerine uy.
+## Metin ve görüntü geri bildirimleri (kullanıcı)
+- Dyatlov ve Flannan metinleri kopuk ve anlatım bozuk bulunduğu için yeniden yazıldı; `KATALOG.md` "Hikâye bağı" ve "Dil" maddelerine uy. Sayıları denetle (9 kişinin hepsi anlatılmalı), final sorusu herkesi kapsasın.
+- Yer ve sayı anlatan bölümleri haritada göster (`rota` + `isik_sutunu`). Pelerinli `siluet` kadına benzetiliyor; insan için `takim:true` ya da `kisiler` kullan.
 
 ## Günlük üretim akışı (zamanlanmış Claude oturumu)
 1. `./kur.sh` (modeller git'te yok). Sonra `konular.json`: ilk `bekliyor` konu; son bölümle aynı türdense bir sonrakini seç.

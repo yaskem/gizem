@@ -1,7 +1,7 @@
 {
  "id": "flannan-feneri",
  "baslik": "3 Fener Bekçisi Aynı Gün Yok Oldu… Flannan Adası",
- "aciklama": "1900 yılının aralık ayında, İskoçya açıklarındaki ıssız bir adada üç fener bekçisi iz bırakmadan kayboldu. Sence onlara ne oldu?",
+ "aciklama": "1900 yılının aralık ayında, İskoçya açıklarındaki ıssız bir adada üç fener bekçisi aynı gün kayboldu. Sence üçü birden feneri neden terk etti?",
  "etiketler": [
   "flannan",
   "denizfeneri",
@@ -19,7 +19,7 @@
  "kapak_an": 1.2,
  "sahneler": [
   {
-   "metin": "Üç adam, ıssız bir adadaki fenerde, aynı gün yok oldu.",
+   "metin": "Üç fener bekçisi, ıssız bir adada, aynı gün *ortadan* *kayboldu*.",
    "ortam": {
     "tip": "okyanus",
     "zaman": "firtina",
@@ -29,7 +29,7 @@
    "nesneler": [
     {
      "tip": "deniz_feneri",
-     "kelime": "yok"
+     "kelime": "kayboldu"
     }
    ],
    "kamera": [
@@ -46,7 +46,7 @@
     },
     {
      "tip": "alcak",
-     "kelime": "yok",
+     "kelime": "aynı",
      "aci": [
       22,
       14
@@ -69,60 +69,64 @@
      "sure_say": 0.3,
      "alt": "bekçi",
      "an": 0.05,
-     "bitis_kelime": "fenerde"
+     "bitis_kelime": "ıssız"
     }
    ],
    "sfx": [
     {
      "tip": "gokgurultusu",
-     "kelime": "yok",
+     "kelime": "kayboldu",
      "ses": 0.6
     }
    ],
-   "ton": "Urgent, tense hook; stress on 'aynı gün'."
+   "ton": "Tense, brisk hook."
   },
   {
-   "metin": "Geriye tek bir iz bile kalmadı. Bugün bile, kimse gerçeği bilmiyor.",
+   "metin": "Geride tuhaf bir ipucu kaldı: Askıda duran tek bir *yağmurluk*.",
+   "ton": "Intrigued, slightly lower.",
    "ortam": {
-    "tip": "okyanus",
-    "zaman": "gece",
-    "dalga": 0.8
+    "tip": "bosluk",
+    "renk": "#7a5a30"
    },
-   "gecis": "karart",
-   "gerilim": 0.2,
-   "bosluk": 0.4,
+   "gecis": "flas",
+   "gerilim": 0.35,
    "nesneler": [
     {
-     "tip": "deniz_feneri",
-     "sonuk": true
+     "tip": "askilik",
+     "adlar": [
+      "DUCAT",
+      "MARSHALL",
+      "McARTHUR"
+     ]
     }
    ],
    "kamera": {
-    "tip": "uzaklas",
+    "tip": "yaklas",
+    "hedef": 0,
     "aci": [
-     -30,
-     -20
+     -20,
+     -4
     ],
     "mesafe": [
-     34,
-     44
+     7.5,
+     5
     ],
     "yukseklik": [
-     1,
-     4
+     0.4,
+     0.1
     ]
    },
    "grafik": [
     {
      "tip": "baslik",
      "metin": "Flannan Feneri",
-     "an": 0.1
+     "an": 0.1,
+     "bitis_kelime": "Askıda"
     }
-   ],
-   "ton": "Sudden quiet; slow, heavy, chilling."
+   ]
   },
   {
-   "metin": "Aralık [1900|bin dokuz yüz]. İskoçya açıklarında, küçücük bir ada. Fenerin ışığı günlerdir *yanmıyordu*.",
+   "metin": "Aralık [1900|bin dokuz yüz], İskoçya. Ducat, Marshall ve McArthur, fenerin ışığını her gece yakmakla görevliydi.",
    "ortam": {
     "tip": "harita",
     "deniz": true,
@@ -133,8 +137,8 @@
    "nesneler": [
     {
      "tip": "rota",
-     "an": 0.4,
-     "bitis_kelime": "ada",
+     "an": 0.3,
+     "bitis_kelime": "Ducat",
      "noktalar": [
       {
        "x": 6,
@@ -150,7 +154,7 @@
        "x": -2,
        "z": 3,
        "ad": "Flannan Adası",
-       "kelime": "küçücük"
+       "kelime": "Ducat"
       }
      ]
     }
@@ -174,14 +178,54 @@
     {
      "tip": "konum",
      "metin": "Kuzey Atlantik",
-     "alt": "26 Aralık 1900",
-     "an": 0.15
+     "alt": "Aralık 1900",
+     "an": 0.15,
+     "bitis_kelime": "fenerin"
     }
    ],
-   "ton": "Calm, steady scene-setting; ominous weight on the last sentence."
+   "ton": "Calm scene-setting."
   },
   {
-   "metin": "Yardım gemisi yaklaştı, düdük çaldı, işaret fişeği attı. Cevap *yoktu*.",
+   "metin": "Ama bir gece, fener *karanlıkta* kaldı.",
+   "ton": "Quiet turn, ominous.",
+   "ortam": {
+    "tip": "okyanus",
+    "zaman": "gece",
+    "dalga": 1
+   },
+   "gecis": "kes",
+   "gerilim": 0.5,
+   "nesneler": [
+    {
+     "tip": "deniz_feneri",
+     "kelime": "karanlıkta"
+    }
+   ],
+   "kamera": {
+    "tip": "uzaklas",
+    "aci": [
+     -26,
+     -14
+    ],
+    "mesafe": [
+     36,
+     42
+    ],
+    "yukseklik": [
+     0,
+     2
+    ]
+   },
+   "sfx": [
+    {
+     "tip": "alt_vurus",
+     "kelime": "karanlıkta",
+     "ses": 0.5
+    }
+   ]
+  },
+  {
+   "metin": "Yardım gemisi adaya on bir gün sonra ulaştı. Düdük çaldı, işaret fişeği attı. Kimse *cevap* vermedi.",
    "ortam": {
     "tip": "okyanus",
     "zaman": "gunduz",
@@ -239,111 +283,127 @@
    "sfx": [
     {
      "tip": "can",
-     "kelime": "düdük",
+     "kelime": "Düdük",
      "ses": 0.4
     },
     {
      "tip": "alt_vurus",
-     "kelime": "yoktu",
+     "kelime": "vermedi",
      "ses": 0.5
     }
    ],
-   "ton": "Growing unease, clipped rhythm; then a flat, hollow 'yoktu'."
+   "ton": "Hopeful, then hollow.",
+   "grafik": [
+    {
+     "tip": "sayi",
+     "deger": 11,
+     "basla": 0,
+     "alt": "gün sonra",
+     "kelime": "on",
+     "boy": 260,
+     "y": 330,
+     "bitis_kelime": "Düdük"
+    }
+   ]
   },
   {
-   "metin": "İçeride yataklar dağınıktı, saat *durmuştu*. Ve bir yağmurluk hâlâ askıdaydı.",
+   "metin": "İçeride saat durmuştu. İki yağmurluk yerinde yoktu. McArthur'un yağmurluğu ise hâlâ *askıdaydı*.",
+   "ton": "Careful, piecing clues together.",
    "ortam": {
-    "tip": "orman",
-    "zaman": "gunduz",
-    "kar": 0,
-    "acik": 14,
-    "agac": 0
+    "tip": "bosluk",
+    "renk": "#7a5a30"
    },
-   "gecis": "kes",
-   "gerilim": 0.55,
+   "gecis": "savrul",
+   "gerilim": 0.5,
    "nesneler": [
     {
-     "tip": "ev",
-     "kar": 0,
-     "kelime": "durmuştu",
-     "don": -0.1
-    },
-    {
-     "tip": "siluet",
-     "x": 3.2,
-     "z": 5,
-     "kelime": "yağmurluk",
-     "boy": 1.1
+     "tip": "askilik",
+     "adlar": [
+      "DUCAT",
+      "MARSHALL",
+      "McARTHUR"
+     ]
     }
    ],
    "kamera": [
     {
      "tip": "yaklas",
+     "hedef": 0,
      "aci": [
-      -10,
-      6
+      -6,
+      -2
      ],
      "mesafe": [
-      17,
-      12
+      6.5,
+      5.6
      ],
      "yukseklik": [
-      1.4,
-      0.8
+      1,
+      1
+     ],
+     "kaydir": [
+      -1.75,
+      1.6,
+      0
+     ]
+    },
+    {
+     "tip": "yaklas",
+     "kelime": "İki",
+     "hedef": 0,
+     "aci": [
+      -4,
+      2
+     ],
+     "mesafe": [
+      11.5,
+      10.5
+     ],
+     "yukseklik": [
+      0.6,
+      0.5
+     ],
+     "kaydir": [
+      -1.75,
+      0.3,
+      0
      ]
     },
     {
      "tip": "yakin",
-     "hedef": 1,
-     "kelime": "yağmurluk",
+     "kelime": "McArthur'un",
+     "hedef": 0,
      "aci": [
       -14,
-      4
-     ],
-     "mesafe": [
-      9,
       6
      ],
-     "yukseklik": [
-      0.5,
-      0.2
-     ]
-    }
-   ],
-   "grafik": [
-    {
-     "tip": "etiketler",
-     "liste": [
-      {
-       "metin": "Yataklar dağınık",
-       "kelime": "yataklar"
-      },
-      {
-       "metin": "Saat durmuş",
-       "kelime": "saat"
-      }
+     "mesafe": [
+      6,
+      4.6
      ],
-     "kelime": "yataklar",
-     "bitis_kelime": "hâlâ"
+     "yukseklik": [
+      0.3,
+      0.1
+     ]
     }
    ],
    "sfx": [
     {
      "tip": "saat",
      "an": 0,
-     "sure": 2.6,
+     "sure": 0.9,
      "ses": 0.35
     }
-   ],
-   "ton": "Hushed discovery, moving through empty rooms; lingering on the raincoat."
+   ]
   },
   {
-   "metin": "Yani biri, dışarıya *montsuz* çıkmıştı.",
+   "metin": "Oysa kurallara göre, fenerde her zaman bir kişi kalmalıydı. Peki son kalan McArthur, neden yağmurluğunu bile almadan *dışarı* çıktı?",
    "ortam": {
     "tip": "orman",
     "zaman": "firtina",
     "kar": 0,
-    "agac": 0
+    "agac": 0,
+    "yagmur": true
    },
    "gecis": "flas",
    "gerilim": 0.8,
@@ -357,21 +417,39 @@
      "fener": true
     }
    ],
-   "kamera": {
-    "tip": "takip",
-    "aci": [
-     -24,
-     -10
-    ],
-    "mesafe": [
-     8.5,
-     6.5
-    ],
-    "yukseklik": [
-     0.8,
-     0.4
-    ]
-   },
+   "kamera": [
+    {
+     "tip": "takip",
+     "aci": [
+      -24,
+      -14
+     ],
+     "mesafe": [
+      9.5,
+      8
+     ],
+     "yukseklik": [
+      1.2,
+      0.8
+     ]
+    },
+    {
+     "tip": "takip",
+     "kelime": "Peki",
+     "aci": [
+      24,
+      12
+     ],
+     "mesafe": [
+      8,
+      6
+     ],
+     "yukseklik": [
+      0.7,
+      0.4
+     ]
+    }
+   ],
    "sfx": [
     {
      "tip": "gokgurultusu",
@@ -379,11 +457,25 @@
      "ses": 0.6
     }
    ],
-   "ton": "Low, disbelieving realisation.",
-   "poz": 1.4
+   "ton": "Reasoning, then a genuinely puzzled question.",
+   "poz": 2.1,
+   "grafik": [
+    {
+     "tip": "etiketler",
+     "liste": [
+      {
+       "metin": "Fener boş bırakılmaz",
+       "kelime": "kurallara",
+       "isaret": "tik"
+      }
+     ],
+     "kelime": "kurallara",
+     "bitis_kelime": "Peki"
+    }
+   ]
   },
   {
-   "metin": "Batı iskelesinde, demir korkuluklar bile yerinden *sökülmüştü*.",
+   "metin": "Batı iskelesindeki demir korkuluklar yerinden *sökülmüştü*.",
    "ortam": {
     "tip": "okyanus",
     "zaman": "firtina",
@@ -442,11 +534,11 @@
      "ses": 0.6
     }
    ],
-   "ton": "Grave, awed by the force of the sea.",
+   "ton": "Awed by the sea's force.",
    "poz": 1.5
   },
   {
-   "metin": "Resmî rapora göre, dev bir *dalga* üçünü birden yakalayıp denize sürükledi. Ama bunu gören kimse yoktu.",
+   "metin": "Resmî rapora göre, dev bir *dalga* üç adamı da denize sürüklemişti.",
    "ortam": {
     "tip": "masa"
    },
@@ -514,10 +606,70 @@
      "guc": 0.7
     }
    ],
-   "ton": "Dry official tone, intensity rising with the wave; then lower, doubtful last sentence."
+   "ton": "Official, steady."
   },
   {
-   "metin": "Anlatılan yarım kalmış sofra ise, sonradan yazılan bir şiirden geliyor. Cesetleri ise, hiçbir zaman *bulunamadı*.",
+   "metin": "Belki de iki bekçi tehlikedeydi ve McArthur onlara *yardıma* koştu. Ama bunu gören kimse yoktu.",
+   "ton": "Speculative, sympathetic; then a quiet drop.",
+   "ortam": {
+    "tip": "orman",
+    "zaman": "firtina",
+    "kar": 0,
+    "agac": 0,
+    "yagmur": true
+   },
+   "gecis": "savrul",
+   "gerilim": 0.75,
+   "poz": 1.5,
+   "nesneler": [
+    {
+     "tip": "kisiler",
+     "adet": 1,
+     "poz": "kos",
+     "yon": 180,
+     "yalin": true,
+     "x": 0.6,
+     "z": 5
+    },
+    {
+     "tip": "kisiler",
+     "adet": 2,
+     "poz": "dur",
+     "yon": 0,
+     "dizilis": "yan",
+     "x": -0.6,
+     "z": -12,
+     "fener": true
+    }
+   ],
+   "kamera": [
+    {
+     "tip": "takip",
+     "hedef": 0,
+     "aci": [
+      -14,
+      -6
+     ],
+     "mesafe": [
+      9,
+      8
+     ],
+     "yukseklik": [
+      1.2,
+      0.9
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "tip": "kalp",
+     "kelime": "McArthur",
+     "ses": 0.35
+    }
+   ]
+  },
+  {
+   "metin": "Üç adamın cesedi hiçbir zaman *bulunamadı*.",
    "ortam": {
     "tip": "okyanus",
     "zaman": "gece",
@@ -556,10 +708,10 @@
      3
     ]
    },
-   "ton": "Confidential, setting the record straight; then sober and final."
+   "ton": "Sober, respectful."
   },
   {
-   "metin": "Kurallara göre fener asla boş bırakılmazdı. Peki, üçü birden neden dışarı çıktı? Sence o gün ne gördüler?",
+   "metin": "Sence o gün, *üçü* birden feneri neden terk etti?",
    "ortam": {
     "tip": "okyanus",
     "zaman": "firtina",
@@ -571,73 +723,38 @@
    "nesneler": [
     {
      "tip": "deniz_feneri",
-     "kelime": "gördüler"
+     "kelime": "terk"
     }
    ],
-   "kamera": [
-    {
-     "tip": "yorunge",
-     "aci": [
-      -40,
-      -15
-     ],
-     "mesafe": [
-      40,
-      36
-     ],
-     "yukseklik": [
-      4,
-      1
-     ]
-    },
-    {
-     "tip": "alcak",
-     "kelime": "Peki",
-     "aci": [
-      18,
-      8
-     ],
-     "mesafe": [
-      36,
-      29
-     ],
-     "yukseklik": [
-      -6,
-      -5
-     ]
-    },
-    {
-     "tip": "yaklas",
-     "kelime": "Sence",
-     "aci": [
-      -4,
-      2
-     ],
-     "mesafe": [
-      44,
-      30
-     ],
-     "yukseklik": [
-      2,
-      5
-     ]
-    }
-   ],
+   "kamera": {
+    "tip": "yaklas",
+    "aci": [
+     -10,
+     2
+    ],
+    "mesafe": [
+     44,
+     31
+    ],
+    "yukseklik": [
+     1,
+     4
+    ]
+   },
    "sfx": [
     {
      "tip": "kalp",
-     "kelime": "Peki",
+     "an": 0,
      "ses": 0.4
     },
     {
      "tip": "yukselis",
-     "kelime": "gördüler",
+     "kelime": "etti",
      "gecikme": 0.4,
      "ses": 0.4
     }
    ],
-   "ton": "Near-whisper, intimate; slow haunting questions that linger."
+   "ton": "Direct, inviting question with quiet mystery."
   }
- ],
- "ses": "Rasalgethi"
+ ]
 }

@@ -1,0 +1,55 @@
+{
+ "ses": "Umbriel",
+ "model": "gemini-3.8-flash-tts",
+ "ton": "Engaging true-story narrator for a fast-paced 60-second vertical video, talking to one curious viewer. Same narrator throughout: warm, confident normal speaking voice with a slight, quiet undertone of mystery; natural native Istanbul Turkish. Lively forward pace, brief pauses. Not whispered, not gloomy, not theatrical.",
+ "sahneler": [
+  {
+   "metin": "Üç fener bekçisi, ıssız bir adada, aynı gün ortadan kayboldu.",
+   "ton": "Tense, brisk hook."
+  },
+  {
+   "metin": "Geride tuhaf bir ipucu kaldı: Askıda duran tek bir yağmurluk.",
+   "ton": "Intrigued, slightly lower."
+  },
+  {
+   "metin": "Aralık bin dokuz yüz, İskoçya. Ducat, Marshall ve McArthur, fenerin ışığını her gece yakmakla görevliydi.",
+   "ton": "Calm scene-setting."
+  },
+  {
+   "metin": "Ama bir gece, fener karanlıkta kaldı.",
+   "ton": "Quiet turn, ominous."
+  },
+  {
+   "metin": "Yardım gemisi adaya on bir gün sonra ulaştı. Düdük çaldı, işaret fişeği attı. Kimse cevap vermedi.",
+   "ton": "Hopeful, then hollow."
+  },
+  {
+   "metin": "İçeride saat durmuştu. İki yağmurluk yerinde yoktu. McArthur'un yağmurluğu ise hâlâ askıdaydı.",
+   "ton": "Careful, piecing clues together."
+  },
+  {
+   "metin": "Oysa kurallara göre, fenerde her zaman bir kişi kalmalıydı. Peki son kalan McArthur, neden yağmurluğunu bile almadan dışarı çıktı?",
+   "ton": "Reasoning, then a genuinely puzzled question."
+  },
+  {
+   "metin": "Batı iskelesindeki demir korkuluklar yerinden sökülmüştü.",
+   "ton": "Awed by the sea's force."
+  },
+  {
+   "metin": "Resmî rapora göre, dev bir dalga üç adamı da denize sürüklemişti.",
+   "ton": "Official, steady."
+  },
+  {
+   "metin": "Belki de iki bekçi tehlikedeydi ve McArthur onlara yardıma koştu. Ama bunu gören kimse yoktu.",
+   "ton": "Speculative, sympathetic; then a quiet drop."
+  },
+  {
+   "metin": "Üç adamın cesedi hiçbir zaman bulunamadı.",
+   "ton": "Sober, respectful."
+  },
+  {
+   "metin": "Sence o gün, üçü birden feneri neden terk etti?",
+   "ton": "Direct, inviting question with quiet mystery."
+  }
+ ]
+}

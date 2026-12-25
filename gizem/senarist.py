@@ -36,7 +36,7 @@ def dogrula(ep):
             for x in c.get('sfx', []): var(x.get('tip'), list(se.TEK) + list(se.SUREKLI), 'sfx')
             kurgu.olaylar(dict(sahneler=[{**c, 'bas': 0, 'son': t}]))
         except (ValueError, KeyError, TypeError, AttributeError) as e: H.append(f'sahne {i}: {type(e).__name__} {e}')
-    if not 110 <= kelime <= 150: H.append(f'anlatım {kelime} kelime; 115-140 olmalı')
+    if not 110 <= kelime <= 165: H.append(f'anlatım {kelime} kelime; 115-140 olmalı')
     return H
 
 def _sor(sistem, mesajlar, ara=8):

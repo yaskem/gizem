@@ -1,8 +1,8 @@
 # Bölüm JSON kataloğu
-Bir bölüm = `bolumler/<id>.json`. Üst alanlar: `id` (küçük harf, tire), `baslik` (≤70 karakter), `aciklama`, `etiketler` [5-8], `kaynaklar` [url, en az 2], `kapak_an` (sn), `ses` (isteğe bağlı Gemini sesi; yoksa ayarlar.json), `sahneler` [8-12].
+Bir bölüm = `bolumler/<id>.json`. Üst alanlar: `id` (küçük harf, tire), `baslik` (≤70 karakter), `aciklama`, `etiketler` [5-8], `kaynaklar` [url, en az 2], `kapak_an` (sn), `ses` (isteğe bağlı Gemini sesi; yoksa ayarlar.json), `sahneler` [8-14].
 
 ## Anlatım (`metin`)
-- Toplam 115-140 kelime (≈60 sn). Kısa, vurucu, konuşma dili cümleler. İlk cümle ≤14 kelime ve en çarpıcı gerçek. Kapanış: izleyiciye soru; mümkünse ilk cümleye dönen döngü.
+- Toplam 115-150 kelime (≈60 sn). Kısa, vurucu, konuşma dili cümleler. İlk cümle ≤14 kelime ve en çarpıcı gerçek. Kapanış: izleyiciye soru; mümkünse ilk cümleye dönen döngü.
 - **Hikâye bağı:** ipuçlarını sıralama, birbirine bağla. Girişte bir soru aç, her sahne bir öncekinin sonucu ya da çelişkisi olsun ("ama", "oysa", "peki neden"), teori hangi ipucunu açıkladığını/açıklamadığını söylesin, final açılan soruya dönsün. Kişilerin adını ve onları insan yapan bir ayrıntıyı ver. Her ipucunun neden tuhaf olduğu anlaşılsın.
 - **Dil:** metni bitince yüksek sesle okur gibi cümle cümle denetle. Her cümlede özne ve yüklem belli olsun; yanlış sözcüğe bağlanan niteleme ("yarı çıplak karanlığa kaçtı" ✗ → "yarı çıplak hâlde karanlığa kaçtı" ✓), belirsiz zamir ("bunu", "son dördü"), çeviri kokan ya da yarım cümle olmasın. Bir kısmı için doğru olanı hepsine yayma.
 - `*kelime*` = kırmızı vurgu (sahne başına en çok 2 kelime; her kelimeyi ayrı yıldızla). Sayı/yabancı ad: `[1959|bin dokuz yüz elli dokuz]` (ekranda|okunuş). Cümle sonu noktalaması şart.
@@ -23,6 +23,7 @@ Her nesne/kamera/grafik/sfx öğesinde an, saniye yerine **kelimeye** bağlanır
 - kisiler: adet, poz dur|yuru|kos|otur, yon(derece, 0=kameraya), dizilis sira|yan|halka|dagınık, canta, yalin (ince giyimli), fener, gizli (kelime anında belirir)
 - ayak_izi: yollar, uzunluk, yon, yalin, canli (ilerleyerek belirir), hiz, parla
 - agac (dev ağaç; boy) · ates (sonuk) · isik_sutunu: noktalar [[x,z],...] · esyalar (bot, çanta, konserve) · cig (kelime) · ev (sonuk; kelime=ışık söner) · siluet (kelime, boy; takim:true = takım elbiseli, kısa saçlı, evrak çantalı erkek; yoksa pelerinli figür)
+- askilik (duvarda üç askı, durmuş saat, yalnız sağdakinde yağmurluk; adlar [3 ad]) → `bosluk` ortamında
 - parasut (yukseklik; kelime=atlayış anı, iner) · kravat, evrak_cantasi (not [satırlar], kelime=not düşer), banknot (adet; deste) → `masa` ortamında, kamera "tepeden" · banknot eski:true → `col` ortamında kuma saçılmış çürük para
 - kaburga (hologram göğüs kafesi; kelime=kırılma), radyasyon, soru → `bosluk` ortamında
 - dosya → `masa` ortamında: baslik, satirlar [≤4], fotolar [≤3 alt yazı], kisi [her fotoğraftaki kişi sayısı], damga (kelime=vuruş). kamera "tepeden", yukseklik [10,8]

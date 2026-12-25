@@ -1,0 +1,59 @@
+{
+ "ses": "Umbriel",
+ "model": "gemini-3.8-flash-tts",
+ "ton": "Engaging true-story narrator for a fast-paced 60-second vertical video, talking to one curious viewer. Same narrator throughout: warm, confident normal speaking voice with a slight, quiet undertone of mystery; natural native Istanbul Turkish. Lively forward pace, brief pauses. Not whispered, not gloomy, not theatrical.",
+ "sahneler": [
+  {
+   "metin": "Dokuz deneyimli dağcı, gece yarısı çadırlarını içeriden kesti ve yarı çıplak hâlde karanlığa kaçtı.",
+   "ton": "Tense, brisk hook; stress on 'içeriden'."
+  },
+  {
+   "metin": "Ekipten yalnızca bir kişi kurtuldu: Hastalandığı için yoldan dönen Yuri Yudin.",
+   "ton": "Quieter, intriguing human detail."
+  },
+  {
+   "metin": "Yıl bin dokuz yüz elli dokuz. Igor Dyatlov'un ekibi, Ural Dağları'nda, yerlilerin Ölü Dağ dediği yamaca kamp kurdu.",
+   "ton": "Calm scene-setting with a hint of foreboding on 'Ölü Dağ'."
+  },
+  {
+   "metin": "Haftalar sonra arama ekibi çadırı buldu. Botlar ve montlar hâlâ içerideydi. İnsan, botunu bile giymeden neden kaçar?",
+   "ton": "Puzzled discovery; the question genuinely curious."
+  },
+  {
+   "metin": "Ayak izleri ormana iniyordu.",
+   "ton": "Following the trail, quiet tension."
+  },
+  {
+   "metin": "İki dağcı, orada, sönmüş bir ateşin yanında bulundu.",
+   "ton": "Sober, clear."
+  },
+  {
+   "metin": "Üç kişi, ateşle çadır arasındaydı. Görünüşe göre, çadıra dönmeye çalışırken ölmüşlerdi.",
+   "ton": "Sober, tracing a map; slight sadness."
+  },
+  {
+   "metin": "Kalan dört kişi ise, ancak üç ay sonra, karın altından çıkarıldı.",
+   "ton": "Lower, heavier."
+  },
+  {
+   "metin": "Bazılarının göğüs kafesi, araba çarpmış gibi kırılmıştı.",
+   "ton": "Disbelieving, rising to 'kırılmıştı'."
+  },
+  {
+   "metin": "Yetkililer ölümleri, karşı konulamaz bir doğa gücüne bağladı ve dosyayı kapattı.",
+   "ton": "Dry and official, slightly doubtful."
+  },
+  {
+   "metin": "iki bin yirmi birde bilim insanları yeni bir açıklama getirdi: Çadırın üzerine çığ düşmüş olabilirdi. Bu, hem kaçışı hem de kırıkları açıklıyordu.",
+   "ton": "Focused, energy rising at the avalanche; then a satisfied, reasoned tone."
+  },
+  {
+   "metin": "Ama bazı kıyafetlerde bulunan radyasyonu açıklamıyordu.",
+   "ton": "A twist; intrigued, lower."
+  },
+  {
+   "metin": "Sence, onları çadırdan kaçıran şey neydi?",
+   "ton": "Direct, inviting question with quiet mystery."
+  }
+ ]
+}

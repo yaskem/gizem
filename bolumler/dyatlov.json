@@ -1,7 +1,7 @@
 {
  "id": "dyatlov",
  "baslik": "Çadırı İÇERİDEN Kestiler… Dyatlov Geçidi'nde Ne Oldu?",
- "aciklama": "1959'da Ural Dağları'nda dokuz deneyimli dağcı, gece yarısı çadırlarını içeriden keserek dondurucu karanlığa kaçtı. Hiçbiri geri dönmedi. Sence o gece ne oldu? Yorumlara yaz.",
+ "aciklama": "1959'da Ural Dağları'nda dokuz deneyimli dağcı, gece yarısı çadırlarını içeriden kesip dondurucu karanlığa kaçtı. Sence onları çadırdan kaçıran şey neydi? Yorumlara yaz.",
  "etiketler": [
   "dyatlovgeçidi",
   "gizem",
@@ -14,12 +14,13 @@
  "kaynaklar": [
   "https://en.wikipedia.org/wiki/Dyatlov_Pass_incident",
   "https://www.nationalgeographic.com/science/article/has-science-solved-history-greatest-adventure-mystery-dyatlov",
-  "https://doi.org/10.1038/s43247-020-00081-8"
+  "https://doi.org/10.1038/s43247-020-00081-8",
+  "https://www.snopes.com/news/2017/12/28/dyatlov-pass-incident/"
  ],
  "kapak_an": 3.2,
  "sahneler": [
   {
-   "metin": "Dokuz deneyimli dağcı, gece yarısı çadırlarını *içeriden* kesip, yarı çıplak karanlığa kaçtı.",
+   "metin": "Dokuz deneyimli dağcı, gece yarısı çadırlarını *içeriden* kesti ve yarı çıplak hâlde karanlığa kaçtı.",
    "ortam": {
     "tip": "kar_dagi",
     "zaman": "firtina"
@@ -41,7 +42,7 @@
      "x": 0.6,
      "z": 1.2,
      "yon": 14,
-     "kelime": "kesip",
+     "kelime": "kesti",
      "gizli": true,
      "tohum": 5
     }
@@ -116,55 +117,88 @@
      "ses": 0.3
     }
    ],
-   "ton": "Urgent, tense hook; tight and quick, stress on 'içeriden'."
+   "ton": "Tense, brisk hook; stress on 'içeriden'."
   },
   {
-   "metin": "Hiçbiri geri dönmedi.",
+   "metin": "Ekipten yalnızca bir kişi kurtuldu: Hastalandığı için yoldan dönen Yuri Yudin.",
+   "ton": "Quieter, intriguing human detail.",
    "ortam": {
     "tip": "kar_dagi",
-    "zaman": "gece"
+    "zaman": "gunduz"
    },
-   "gecis": "karart",
-   "gerilim": 0.2,
-   "bosluk": 0.45,
+   "gecis": "flas",
+   "gerilim": 0.3,
    "nesneler": [
     {
-     "tip": "ayak_izi",
-     "yollar": 9,
-     "uzunluk": 34,
-     "yon": 180,
-     "z": 7,
-     "yalin": true
+     "tip": "kisiler",
+     "adet": 1,
+     "poz": "yuru",
+     "canta": true,
+     "yon": 15,
+     "x": 0.4,
+     "z": 2.5,
+     "tohum": 9
+    },
+    {
+     "tip": "kisiler",
+     "adet": 9,
+     "poz": "yuru",
+     "canta": true,
+     "dizilis": "sira",
+     "yon": 195,
+     "x": -1.2,
+     "z": -4
     }
    ],
-   "kamera": {
-    "tip": "yaklas",
-    "hedef": [
-     0,
-     1.6,
-     -6
-    ],
-    "aci": [
-     -4,
-     4
-    ],
-    "mesafe": [
-     13,
-     10.5
-    ],
-    "yukseklik": [
-     2.6,
-     1.7
-    ]
-   },
+   "kamera": [
+    {
+     "tip": "yaklas",
+     "hedef": 1,
+     "aci": [
+      -16,
+      -8
+     ],
+     "mesafe": [
+      17,
+      14
+     ],
+     "yukseklik": [
+      2.4,
+      1.8
+     ]
+    },
+    {
+     "tip": "takip",
+     "kelime": "Hastalandığı",
+     "hedef": 0,
+     "aci": [
+      16,
+      8
+     ],
+     "mesafe": [
+      8.5,
+      7
+     ],
+     "yukseklik": [
+      0.9,
+      0.6
+     ]
+    }
+   ],
    "grafik": [
     {
      "tip": "baslik",
      "metin": "Dyatlov Geçidi",
-     "an": 0.1
+     "an": 0.1,
+     "bitis_kelime": "Hastalandığı"
+    },
+    {
+     "tip": "konum",
+     "metin": "Yuri Yudin",
+     "alt": "Tek kurtulan",
+     "kelime": "yoldan"
     }
-   ],
-   "ton": "Sudden quiet; slow, heavy, final."
+   ]
   },
   {
    "metin": "Yıl [1959|bin dokuz yüz elli dokuz]. Igor Dyatlov'un ekibi, Ural Dağları'nda, yerlilerin *Ölü* *Dağ* dediği yamaca kamp kurdu.",
@@ -231,10 +265,10 @@
      "an": 0.15
     }
    ],
-   "ton": "Calm, steady scene-setting; ominous weight on 'Ölü Dağ'."
+   "ton": "Calm scene-setting with a hint of foreboding on 'Ölü Dağ'."
   },
   {
-   "metin": "Haftalar sonra çadır bulundu. Botlar, montlar, yiyecekler. Hepsi *içerideydi*.",
+   "metin": "Haftalar sonra arama ekibi çadırı buldu. Botlar ve montlar hâlâ *içerideydi*. İnsan, botunu bile giymeden neden kaçar?",
    "ortam": {
     "tip": "kar_dagi",
     "zaman": "gece"
@@ -313,10 +347,6 @@
       {
        "metin": "Montlar",
        "kelime": "montlar"
-      },
-      {
-       "metin": "Yiyecekler",
-       "kelime": "yiyecekler"
       }
      ],
      "kelime": "Botlar"
@@ -325,14 +355,14 @@
    "sfx": [
     {
      "tip": "deklansor",
-     "kelime": "bulundu",
+     "kelime": "buldu",
      "ses": 0.4
     }
    ],
-   "ton": "Puzzled discovery; clipped list, then a lowered, chilling 'içerideydi'."
+   "ton": "Puzzled discovery; the question genuinely curious."
   },
   {
-   "metin": "Kardaki ayak izleri ormana iniyordu. Kimi çoraplıydı, kimi *yalınayak*.",
+   "metin": "Ayak izleri *ormana* iniyordu.",
    "ortam": {
     "tip": "kar_dagi",
     "zaman": "gece",
@@ -354,56 +384,32 @@
      "parla": "#2f8fe0"
     }
    ],
-   "kamera": [
-    {
-     "tip": "takip",
-     "hedef": [
-      0,
-      1.2,
-      8
-     ],
-     "aci": [
-      176,
-      184
-     ],
-     "mesafe": [
-      12,
-      8.5
-     ],
-     "yukseklik": [
-      2.6,
-      1.5
-     ]
-    },
-    {
-     "tip": "tepeden",
-     "kelime": "yalınayak",
-     "hedef": [
-      0,
-      0,
-      -1
-     ],
-     "aci": [
-      170,
-      182
-     ],
-     "mesafe": [
-      2,
-      1.6
-     ],
-     "yukseklik": [
-      4.4,
-      3.4
-     ]
-    }
-   ],
+   "kamera": {
+    "tip": "takip",
+    "hedef": [
+     0,
+     1.2,
+     8
+    ],
+    "aci": [
+     176,
+     184
+    ],
+    "mesafe": [
+     12,
+     8.5
+    ],
+    "yukseklik": [
+     2.6,
+     1.5
+    ]
+   },
    "grafik": [
     {
      "tip": "termometre",
      "basla": 5,
      "deger": -25,
-     "an": 0.4,
-     "bitis_kelime": "Kimi"
+     "an": 0.2
     }
    ],
    "sfx": [
@@ -413,10 +419,10 @@
      "ses": 0.22
     }
    ],
-   "ton": "Hushed and uneasy, following a trail step by step."
+   "ton": "Following the trail, quiet tension."
   },
   {
-   "metin": "İlk iki ceset, bir buçuk kilometre aşağıda, sönmüş bir ateşin yanındaydı.",
+   "metin": "*İki* dağcı, orada, sönmüş bir ateşin yanında bulundu.",
    "ortam": {
     "tip": "orman",
     "zaman": "gece",
@@ -469,18 +475,259 @@
    },
    "grafik": [
     {
-     "tip": "mesafe",
-     "deger": 1.5,
-     "birim": "km",
-     "bas": "Çadır",
-     "son": "Orman",
-     "kelime": "bir"
+     "tip": "sayi",
+     "deger": 2,
+     "basla": 0,
+     "sure_say": 0.2,
+     "alt": "ateşin yanında",
+     "an": 0.1,
+     "boy": 250,
+     "y": 330
     }
    ],
-   "ton": "Sober, grave, matter-of-fact."
+   "ton": "Sober, clear."
   },
   {
-   "metin": "Son dördü ise üç ay sonra, metrelerce karın altından çıktı. Göğüs kafesleri *parçalanmıştı*. Doktor, bunu bir *araba* *kazasının* gücüne benzetti. Ama dışarıda, neredeyse *hiç* yara yoktu.",
+   "metin": "*Üç* kişi, ateşle çadır arasındaydı. Görünüşe göre, çadıra dönmeye çalışırken ölmüşlerdi.",
+   "ton": "Sober, tracing a map; slight sadness.",
+   "ortam": {
+    "tip": "harita",
+    "tohum": 3
+   },
+   "gecis": "zoom",
+   "gerilim": 0.45,
+   "nesneler": [
+    {
+     "tip": "rota",
+     "an": -3,
+     "bitis": -2,
+     "hedefNokta": 2,
+     "noktalar": [
+      {
+       "x": 4.5,
+       "z": -5,
+       "ad": "Çadır",
+       "an": -3
+      },
+      {
+       "x": 2.2,
+       "z": -2.4,
+       "kelime": "kişi"
+      },
+      {
+       "x": 0.9,
+       "z": -1,
+       "ad": "3 kişi",
+       "kelime": "kişi",
+       "gecikme": 0.15
+      },
+      {
+       "x": -0.5,
+       "z": 0.6,
+       "kelime": "kişi",
+       "gecikme": 0.3
+      },
+      {
+       "x": -2.4,
+       "z": 3,
+       "ad": "Ateş: 2 kişi",
+       "an": -3
+      },
+      {
+       "x": -3.7,
+       "z": 5.6,
+       "an": 60
+      }
+     ]
+    },
+    {
+     "tip": "isik_sutunu",
+     "noktalar": [
+      [
+       2.2,
+       -2.4
+      ],
+      [
+       0.9,
+       -1
+      ],
+      [
+       -0.5,
+       0.6
+      ]
+     ],
+     "kelime": "kişi"
+    }
+   ],
+   "kamera": [
+    {
+     "tip": "dron",
+     "hedef": 0,
+     "aci": [
+      -20,
+      -8
+     ],
+     "mesafe": [
+      13,
+      11
+     ],
+     "yukseklik": [
+      12,
+      10
+     ]
+    },
+    {
+     "tip": "dron",
+     "kelime": "Görünüşe",
+     "hedef": 0,
+     "aci": [
+      6,
+      16
+     ],
+     "mesafe": [
+      9,
+      7.5
+     ],
+     "yukseklik": [
+      8,
+      6.5
+     ]
+    }
+   ]
+  },
+  {
+   "metin": "Kalan *dört* kişi ise, ancak üç ay sonra, karın altından çıkarıldı.",
+   "ton": "Lower, heavier.",
+   "ortam": {
+    "tip": "harita",
+    "tohum": 3
+   },
+   "gecis": "kes",
+   "gerilim": 0.5,
+   "nesneler": [
+    {
+     "tip": "rota",
+     "an": -3,
+     "bitis": -2,
+     "hedefNokta": 4,
+     "noktalar": [
+      {
+       "x": 4.5,
+       "z": -5,
+       "ad": "Çadır",
+       "an": -3
+      },
+      {
+       "x": 2.2,
+       "z": -2.4,
+       "an": -3
+      },
+      {
+       "x": 0.9,
+       "z": -1,
+       "ad": "3 kişi",
+       "an": -3
+      },
+      {
+       "x": -0.5,
+       "z": 0.6,
+       "an": -3
+      },
+      {
+       "x": -2.4,
+       "z": 3,
+       "ad": "Ateş: 2 kişi",
+       "an": -3
+      },
+      {
+       "x": -3.7,
+       "z": 5.6,
+       "ad": "Dere: 4 kişi",
+       "kelime": "dört"
+      }
+     ]
+    },
+    {
+     "tip": "isik_sutunu",
+     "noktalar": [
+      [
+       -4.1,
+       5.2
+      ],
+      [
+       -3.3,
+       5.3
+      ],
+      [
+       -4.1,
+       6
+      ],
+      [
+       -3.3,
+       6.1
+      ]
+     ],
+     "kelime": "dört"
+    }
+   ],
+   "kamera": [
+    {
+     "tip": "dron",
+     "hedef": 0,
+     "aci": [
+      -10,
+      -2
+     ],
+     "mesafe": [
+      9,
+      8.5
+     ],
+     "yukseklik": [
+      9,
+      8.5
+     ],
+     "kaydir": [
+      -0.4,
+      -1.6,
+      0.6
+     ]
+    },
+    {
+     "tip": "dron",
+     "kelime": "karın",
+     "hedef": 0,
+     "aci": [
+      4,
+      12
+     ],
+     "mesafe": [
+      17,
+      18
+     ],
+     "yukseklik": [
+      15,
+      16
+     ],
+     "kaydir": [
+      2.1,
+      1.5,
+      -2.4
+     ]
+    }
+   ],
+   "grafik": [
+    {
+     "tip": "sayi",
+     "metin": "2 + 3 + 4 = 9",
+     "alt": "dokuz dağcı",
+     "kelime": "karın",
+     "boy": 170,
+     "y": 250
+    }
+   ]
+  },
+  {
+   "metin": "Bazılarının göğüs kafesi, araba *çarpmış* gibi *kırılmıştı*.",
    "ortam": {
     "tip": "bosluk"
    },
@@ -489,7 +736,7 @@
    "nesneler": [
     {
      "tip": "kaburga",
-     "kelime": "parçalanmıştı",
+     "kelime": "kırılmıştı",
      "don": -0.75
     }
    ],
@@ -516,116 +763,40 @@
     },
     {
      "tip": "yakin",
-     "kelime": "parçalanmıştı",
+     "kelime": "kırılmıştı",
      "aci": [
       26,
       8
      ],
      "mesafe": [
-      4.0,
+      4,
       4.6
      ],
      "yukseklik": [
       0.35,
       0.2
      ]
-    },
-    {
-     "tip": "uzaklas",
-     "kelime": "Ama",
-     "aci": [
-      -14,
-      4
-     ],
-     "mesafe": [
-      5.4,
-      7.6
-     ],
-     "yukseklik": [
-      0.3,
-      0.8
-     ]
     }
    ],
-   "grafik": [
-    {
-     "tip": "sayi",
-     "deger": 4,
-     "basla": 0,
-     "sure_say": 0.3,
-     "alt": "ceset",
-     "an": 0.1,
-     "bitis_kelime": "metrelerce",
-     "boy": 230,
-     "y": 290
-    },
-    {
-     "tip": "etiketler",
-     "y": 330,
-     "kelime": "hiç",
-     "liste": [
-      {
-       "metin": "Dış yara: yok",
-       "kelime": "hiç"
-      }
-     ]
-    }
-   ],
+   "grafik": [],
    "sarsinti": [
     {
-     "kelime": "parçalanmıştı",
+     "kelime": "kırılmıştı",
      "guc": 1.4
     }
    ],
-   "kizar": [],
    "sfx": [
     {
      "tip": "yukselis",
-     "kelime": "parçalanmıştı",
-     "ses": 0.4
-    },
-    {
-     "tip": "kalp",
-     "kelime": "Ama",
+     "kelime": "kırılmıştı",
      "ses": 0.4
     }
    ],
-   "ton": "Building dread, tension rising to 'parçalanmıştı'; then lower and disbelieving on the last sentence."
+   "ton": "Disbelieving, rising to 'kırılmıştı'.",
+   "bosluk": 0.35
   },
   {
-   "metin": "Bazı kıyafetlerde *radyasyon* bile vardı.",
-   "ortam": {
-    "tip": "bosluk",
-    "renk": "#c98a1a"
-   },
-   "gecis": "parazit",
-   "gerilim": 0.85,
-   "nesneler": [
-    {
-     "tip": "radyasyon",
-     "an": 0.15
-    }
-   ],
-   "kamera": {
-    "tip": "yaklas",
-    "aci": [
-     -16,
-     12
-    ],
-    "mesafe": [
-     9,
-     6.4
-    ],
-    "yukseklik": [
-     0.6,
-     0.3
-    ]
-   },
-   "grafik": [],
-   "ton": "Low, secretive, unsettling revelation."
-  },
-  {
-   "metin": "Sovyet yetkililer dosyayı tek cümleyle kapattı: Karşı konulamaz bir *doğa* *gücü*.",
+   "metin": "Yetkililer ölümleri, karşı konulamaz bir *doğa* *gücüne* bağladı ve dosyayı kapattı.",
    "ortam": {
     "tip": "masa"
    },
@@ -667,7 +838,7 @@
     },
     {
      "tip": "tepeden",
-     "kelime": "Karşı",
+     "kelime": "doğa",
      "aci": [
       8,
       16
@@ -688,10 +859,10 @@
      "guc": 0.7
     }
    ],
-   "ton": "Dry official coldness; deliberate, weighty final phrase."
+   "ton": "Dry and official, slightly doubtful."
   },
   {
-   "metin": "[2021'de|iki bin yirmi birde] bilim insanları yeni bir açıklama buldu: Gecikmeli bir *çığ*. Kar kütlesi, onlar uyurken üzerlerine çökmüş olabilir.",
+   "metin": "[2021'de|iki bin yirmi birde] bilim insanları yeni bir açıklama getirdi: Çadırın üzerine *çığ* düşmüş olabilirdi. Bu, hem kaçışı hem de kırıkları açıklıyordu.",
    "ortam": {
     "tip": "kar_dagi",
     "zaman": "gece",
@@ -704,8 +875,8 @@
      "tip": "cadir",
      "don": 0.1,
      "ezilme": {
-      "kelime": "Kar",
-      "gecikme": 0.35
+      "kelime": "düşmüş",
+      "gecikme": 0.2
      }
     },
     {
@@ -732,7 +903,7 @@
     },
     {
      "tip": "alcak",
-     "kelime": "Kar",
+     "kelime": "düşmüş",
      "hedef": 0,
      "aci": [
       24,
@@ -758,7 +929,23 @@
      "alt": "yeni teori",
      "y": 330,
      "an": 0.1,
-     "bitis_kelime": "Gecikmeli"
+     "bitis_kelime": "Çadırın"
+    },
+    {
+     "tip": "etiketler",
+     "kelime": "kaçışı",
+     "liste": [
+      {
+       "metin": "Kaçış",
+       "kelime": "kaçışı",
+       "isaret": "tik"
+      },
+      {
+       "metin": "Kırıklar",
+       "kelime": "kırıkları",
+       "isaret": "tik"
+      }
+     ]
     }
    ],
    "sarsinti": [
@@ -767,18 +954,57 @@
      "guc": 1.2
     },
     {
-     "kelime": "Kar",
-     "guc": 1.0
-    },
-    {
-     "kelime": "uyurken",
-     "guc": 0.9
+     "kelime": "düşmüş",
+     "guc": 1
     }
    ],
-   "ton": "Focused and explanatory, then accelerating intensity as the avalanche strikes."
+   "ton": "Focused, energy rising at the avalanche; then a satisfied, reasoned tone."
   },
   {
-   "metin": "Ama kimse *kesin* olarak bilmiyor. Sence onları, bu geceye kaçıran şey neydi?",
+   "metin": "Ama bazı kıyafetlerde bulunan *radyasyonu* açıklamıyordu.",
+   "ortam": {
+    "tip": "bosluk",
+    "renk": "#c98a1a"
+   },
+   "gecis": "parazit",
+   "gerilim": 0.85,
+   "nesneler": [
+    {
+     "tip": "radyasyon",
+     "an": 0.15
+    }
+   ],
+   "kamera": {
+    "tip": "yaklas",
+    "aci": [
+     -16,
+     12
+    ],
+    "mesafe": [
+     9,
+     6.4
+    ],
+    "yukseklik": [
+     0.6,
+     0.3
+    ]
+   },
+   "grafik": [
+    {
+     "tip": "etiketler",
+     "kelime": "radyasyonu",
+     "liste": [
+      {
+       "metin": "Radyasyon",
+       "kelime": "radyasyonu"
+      }
+     ]
+    }
+   ],
+   "ton": "A twist; intrigued, lower."
+  },
+  {
+   "metin": "Sence, onları çadırdan *kaçıran* şey neydi?",
    "ortam": {
     "tip": "kar_dagi",
     "zaman": "firtina"
@@ -788,67 +1014,43 @@
    "bosluk": 0.5,
    "nesneler": [
     {
-     "tip": "siluet",
-     "z": -7,
-     "kelime": "Sence",
-     "boy": 1.3
-    },
-    {
      "tip": "cadir",
-     "x": 0,
-     "z": 2.4,
-     "don": 0.5,
      "yirtik": true,
-     "isik": 0.7
-    }
-   ],
-   "kamera": [
-    {
-     "tip": "yaklas",
-     "hedef": 1,
-     "aci": [
-      -8,
-      4
-     ],
-     "mesafe": [
-      13,
-      10
-     ],
-     "yukseklik": [
-      1.4,
-      1
-     ]
+     "an": -5,
+     "isik": 0.8,
+     "don": 0.15
     },
     {
-     "tip": "yaklas",
-     "kelime": "Sence",
-     "hedef": 0,
-     "aci": [
-      -6,
-      5
-     ],
-     "mesafe": [
-      14,
-      7
-     ],
-     "yukseklik": [
-      0.3,
-      0.1
-     ]
+     "tip": "ayak_izi",
+     "yollar": 9,
+     "uzunluk": 16,
+     "yon": 14,
+     "z": 2,
+     "yalin": true
     }
    ],
+   "kamera": {
+    "tip": "uzaklas",
+    "hedef": 0,
+    "aci": [
+     10,
+     22
+    ],
+    "mesafe": [
+     10,
+     15
+    ],
+    "yukseklik": [
+     1.6,
+     2.6
+    ]
+   },
    "grafik": [],
-   "sessizlik": [
-    {
-     "kelime": "bilmiyor",
-     "gecikme": 0.5,
-     "sure": 0.6
-    }
-   ],
+   "sessizlik": [],
    "sfx": [
     {
-     "tip": "ters",
-     "kelime": "Sence",
+     "tip": "kalp",
+     "an": 0,
      "ses": 0.4
     },
     {
@@ -856,15 +1058,10 @@
      "kelime": "neydi",
      "gecikme": 0.55,
      "ses": 0.4
-    },
-    {
-     "tip": "kalp",
-     "kelime": "Sence",
-     "ses": 0.4
     }
    ],
-   "ton": "Near-whisper, intimate; slow haunting question that lingers."
+   "ton": "Direct, inviting question with quiet mystery.",
+   "poz": 1.2
   }
- ],
- "ses": "Rasalgethi"
+ ]
 }
