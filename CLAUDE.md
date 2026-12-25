@@ -68,6 +68,9 @@ Bulut oturumunda Gemini anahtarı ağ vekilinden otomatik eklenir (`x-goog-api-k
 - Yeni bölümlerin sesi `Umbriel` (kullanıcının seçimi): doğal, sıcak, hafif meraklı ton. Fısıltılı/aşırı gizemli ton İSTENMİYOR. Dyatlov ve Flannan JSON'undaki `ses: Rasalgethi` kalsın, yoksa kayıtları yeniden üretilir.
 - D.B. Cooper seslendirildi (tek istek, 51 sn).
 
+## Metin onayı
+- Kullanıcı Dyatlov ve Flannan metinlerini kopuk ve anlatım bozuk buldu. Yeni metinler onay bekliyor; onaysız seslendirme/render alma. Yazarken `KATALOG.md` "Hikâye bağı" ve "Dil" maddelerine uy.
+
 ## Günlük üretim akışı (zamanlanmış Claude oturumu)
 1. `./kur.sh` (modeller git'te yok). Sonra `konular.json`: ilk `bekliyor` konu; son bölümle aynı türdense bir sonrakini seç.
 2. Gerçekleri en az iki kaynaktan doğrula, `KATALOG.md`'ye göre `bolumler/<id>.json` yaz (`ses` alanı gerekmez), `senarist.dogrula()` → `[]`.

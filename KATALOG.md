@@ -3,6 +3,8 @@ Bir bölüm = `bolumler/<id>.json`. Üst alanlar: `id` (küçük harf, tire), `b
 
 ## Anlatım (`metin`)
 - Toplam 115-140 kelime (≈60 sn). Kısa, vurucu, konuşma dili cümleler. İlk cümle ≤14 kelime ve en çarpıcı gerçek. Kapanış: izleyiciye soru; mümkünse ilk cümleye dönen döngü.
+- **Hikâye bağı:** ipuçlarını sıralama, birbirine bağla. Girişte bir soru aç, her sahne bir öncekinin sonucu ya da çelişkisi olsun ("ama", "oysa", "peki neden"), teori hangi ipucunu açıkladığını/açıklamadığını söylesin, final açılan soruya dönsün. Kişilerin adını ve onları insan yapan bir ayrıntıyı ver. Her ipucunun neden tuhaf olduğu anlaşılsın.
+- **Dil:** metni bitince yüksek sesle okur gibi cümle cümle denetle. Her cümlede özne ve yüklem belli olsun; yanlış sözcüğe bağlanan niteleme ("yarı çıplak karanlığa kaçtı" ✗ → "yarı çıplak hâlde karanlığa kaçtı" ✓), belirsiz zamir ("bunu", "son dördü"), çeviri kokan ya da yarım cümle olmasın. Bir kısmı için doğru olanı hepsine yayma.
 - `*kelime*` = kırmızı vurgu (sahne başına en çok 2 kelime; her kelimeyi ayrı yıldızla). Sayı/yabancı ad: `[1959|bin dokuz yüz elli dokuz]` (ekranda|okunuş). Cümle sonu noktalaması şart.
 - Yalnız kaynaklı gerçekler; teori ise "olabilir", "iddiaya göre". Kan, ceset, aşağılama yok; ölüler ışık sütunuyla temsil edilir.
 
