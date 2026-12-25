@@ -41,7 +41,7 @@ Bulut oturumunda Gemini anahtarı ağ vekilinden otomatik eklenir (`x-goog-api-k
 | `motor/motor.js` | Kamera, geçiş, ışık patlaması/alan derinliği/renk, kare çizimi |
 | `motor/ortamlar.js` · `nesneler.js` | 3D ortamlar ve nesneler |
 | `motor/grafik.js` | Altyazı ve hareketli grafikler |
-| `.github/workflows/uret.yml` | Günlük otomatik üretim (henüz çalıştırılmadı) |
+| `.github/workflows/uret.yml` | Elle başlatılan yedek üretim; iki API anahtarı ister (henüz çalıştırılmadı) |
 
 ## Yeni bölüm eklemek
 **Otomatik:** `konular.json`'a `{"konu":"…","durum":"bekliyor"}` ekle → `python3 uret.py --siradaki` (`ANTHROPIC_API_KEY` ya da `ant auth login` gerekir).
@@ -59,7 +59,7 @@ Bulut oturumunda Gemini anahtarı ağ vekilinden otomatik eklenir (`x-goog-api-k
 
 ## Kalan işler
 - [x] Flannan Adası render edildi (57 sn, Rasalgethi, tek istek).
-- [ ] Depo: kod bir GitHub deposuna konmalı; Actions ancak o zaman her gün çalışır. Depo gizli anahtarları: `ANTHROPIC_API_KEY`, `GEMINI_API_KEY`. Kullanıcının GitHub hesabı Claude'a bağlı değildi; bağlanınca `gizem-fabrikasi` adlı private depo formu yeniden açılmalı.
+- [x] Depo: https://github.com/yaskem/gizem (herkese AÇIK; anahtar, e-posta gibi özel bilgi koyma). Kullanıcı doğrudan `main` dalına göndermeyi istedi.
 - [ ] `senarist.yaz()` ve `konu_oner()` gerçek API çağrısıyla denenmedi (anahtar yoktu); doğrulayıcı ve hazır senaryolu kuyruk yalnız seslendirme başlangıcına kadar denendi.
 - [ ] YouTube/Instagram/TikTok'a otomatik yükleme yok; video ve `paylasim.txt` elle yüklenir.
 - [ ] Çeşitlilik: şehir, iç mekân ve uzay ortamları yok; kuyruktaki bazı konular (Wow! sinyali, dans salgını, Antikythera) bunlara ihtiyaç duyar.
@@ -67,3 +67,10 @@ Bulut oturumunda Gemini anahtarı ağ vekilinden otomatik eklenir (`x-goog-api-k
 ## Ses seçimi
 - Yeni bölümlerin sesi `Umbriel` (kullanıcının seçimi): doğal, sıcak, hafif meraklı ton. Fısıltılı/aşırı gizemli ton İSTENMİYOR. Dyatlov ve Flannan JSON'undaki `ses: Rasalgethi` kalsın, yoksa kayıtları yeniden üretilir.
 - D.B. Cooper seslendirildi (tek istek, 51 sn).
+
+## Günlük üretim akışı (zamanlanmış Claude oturumu)
+1. `./kur.sh` (modeller git'te yok). Sonra `konular.json`: ilk `bekliyor` konu; son bölümle aynı türdense bir sonrakini seç.
+2. Gerçekleri en az iki kaynaktan doğrula, `KATALOG.md`'ye göre `bolumler/<id>.json` yaz (`ses` alanı gerekmez), `senarist.dogrula()` → `[]`.
+3. Görüntüyü seslendirmeden önce denemek için kopya bir klasörde `ses_motoru: "piper"` kullan; en çok bir-iki tur kare bak.
+4. `python3 uret.py bolumler/<id>.json` (tek Gemini isteği, ~7 dk render; arka planda çalıştır). 429 gelirse yeniden deneme, durumu bildir.
+5. Konuyu `yazildi` yap; `bolumler`, `kayitlar`, `konular.json` commit edip `main`'e gönder. Videoyu, kapağı ve paylaşım metnini kullanıcıya gönder. Video dosyaları git'e girmez. Hiçbir platforma yükleme yapma.

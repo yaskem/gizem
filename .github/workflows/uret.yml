@@ -1,6 +1,6 @@
-name: Günlük gizem videosu
+name: Gizem videosu (elle)
 on:
-  schedule: [{cron: "17 5 * * *"}]   # her gün 08:17 (TSİ)
+  # Günlük üretim Claude zamanlanmış göreviyle yapılır. ANTHROPIC_API_KEY ve GEMINI_API_KEY eklenirse buradan elle başlatılabilir.
   workflow_dispatch: {inputs: {adet: {description: Video sayısı, default: "1"}}}
 permissions: {contents: write}
 concurrency: gizem
@@ -21,4 +21,4 @@ jobs:
         with: {name: "video-${{ github.run_number }}", path: "cikti/*/*.mp4\ncikti/*/kapak.jpg\ncikti/*/paylasim.txt\ncikti/*/altyazi.srt"}
       - run: |
           git config user.name gizem-bot; git config user.email gizem-bot@users.noreply.github.com
-          git add bolumler konular.json; git diff --cached --quiet || { git commit -m "Yeni bölüm"; git push; }
+          git add bolumler kayitlar konular.json; git diff --cached --quiet || { git commit -m "Yeni bölüm"; git push; }
