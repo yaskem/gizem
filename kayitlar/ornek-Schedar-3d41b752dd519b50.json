@@ -1,0 +1,15 @@
+{
+ "ses": "Schedar",
+ "model": "gemini-3.8-flash-tts",
+ "ton": "Magnetic, deeply mysterious storyteller sharing a dark secret in the listener's ear. Same narrator throughout: low, close-mic, breathy, almost whispering but always clear; natural native Istanbul Turkish. Hypnotic, suspenseful pacing with small deliberate pauses, yet never dragging; never theatrical, cheerful or newsreader-like.",
+ "sahneler": [
+  {
+   "metin": "Bir adam uçak kaçırdı, gece karanlığında atladı ve yok oldu.",
+   "ton": "Whispered hook, right at the ear; slow burn, tiny pause before 'yok oldu'."
+  },
+  {
+   "metin": "Yarım asır geçti. Onun gerçekte kim olduğunu hâlâ kimse bilmiyor.",
+   "ton": "Drops even lower; secretive, leaning in, savouring the mystery."
+  }
+ ]
+}

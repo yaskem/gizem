@@ -63,3 +63,6 @@ Bulut oturumunda Gemini anahtarı ağ vekilinden otomatik eklenir (`x-goog-api-k
 - [ ] `senarist.yaz()` ve `konu_oner()` gerçek API çağrısıyla denenmedi (anahtar yoktu); doğrulayıcı ve hazır senaryolu kuyruk yalnız seslendirme başlangıcına kadar denendi.
 - [ ] YouTube/Instagram/TikTok'a otomatik yükleme yok; video ve `paylasim.txt` elle yüklenir.
 - [ ] Çeşitlilik: şehir, iç mekân ve uzay ortamları yok; kuyruktaki bazı konular (Wow! sinyali, dans salgını, Antikythera) bunlara ihtiyaç duyar.
+
+## Devam eden
+- D.B. Cooper: metin taslağı `bolumler/taslak/db-cooper.json` (yalnız metin ve ton; sahneler kurulmadı). Kullanıcının ses ve metin onayı bekleniyor, onaysız seslendirme/render alma. `gemini_ton` daha fısıltılı ve gizemli yapıldı.
