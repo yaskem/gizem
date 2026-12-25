@@ -1,0 +1,47 @@
+{
+ "ses": "Rasalgethi",
+ "model": "gemini-3.8-flash-tts",
+ "ton": "Mysterious true-story documentary narrator for a fast-paced 60-second vertical video. Same narrator throughout: low, close, restrained voice, natural native Istanbul Turkish. Brisk forward momentum, brief pauses, clear emphasis on key words; never theatrical or cheerful.",
+ "sahneler": [
+  {
+   "metin": "Üç adam, ıssız bir adadaki fenerde, aynı gün yok oldu.",
+   "ton": "Urgent, tense hook; stress on 'aynı gün'."
+  },
+  {
+   "metin": "Geriye tek bir iz bile kalmadı. Bugün bile, kimse gerçeği bilmiyor.",
+   "ton": "Sudden quiet; slow, heavy, chilling."
+  },
+  {
+   "metin": "Aralık bin dokuz yüz. İskoçya açıklarında, küçücük bir ada. Fenerin ışığı günlerdir yanmıyordu.",
+   "ton": "Calm, steady scene-setting; ominous weight on the last sentence."
+  },
+  {
+   "metin": "Yardım gemisi yaklaştı, düdük çaldı, işaret fişeği attı. Cevap yoktu.",
+   "ton": "Growing unease, clipped rhythm; then a flat, hollow 'yoktu'."
+  },
+  {
+   "metin": "İçeride yataklar dağınıktı, saat durmuştu. Ve bir yağmurluk hâlâ askıdaydı.",
+   "ton": "Hushed discovery, moving through empty rooms; lingering on the raincoat."
+  },
+  {
+   "metin": "Yani biri, dışarıya montsuz çıkmıştı.",
+   "ton": "Low, disbelieving realisation."
+  },
+  {
+   "metin": "Batı iskelesinde, demir korkuluklar bile yerinden sökülmüştü.",
+   "ton": "Grave, awed by the force of the sea."
+  },
+  {
+   "metin": "Resmî rapora göre, dev bir dalga üçünü birden yakalayıp denize sürükledi. Ama bunu gören kimse yoktu.",
+   "ton": "Dry official tone, intensity rising with the wave; then lower, doubtful last sentence."
+  },
+  {
+   "metin": "Anlatılan yarım kalmış sofra ise, sonradan yazılan bir şiirden geliyor. Cesetleri ise, hiçbir zaman bulunamadı.",
+   "ton": "Confidential, setting the record straight; then sober and final."
+  },
+  {
+   "metin": "Kurallara göre fener asla boş bırakılmazdı. Peki, üçü birden neden dışarı çıktı? Sence o gün ne gördüler?",
+   "ton": "Near-whisper, intimate; slow haunting questions that linger."
+  }
+ ]
+}
