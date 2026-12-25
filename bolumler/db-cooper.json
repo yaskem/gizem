@@ -111,7 +111,8 @@
    "nesneler": [
     {
      "tip": "siluet",
-     "boy": 1.15
+     "boy": 1.15,
+     "takim": true
     }
    ],
    "kamera": [
@@ -447,8 +448,13 @@
      3
     ],
     "yukseklik": [
-     9,
-     7.2
+     10,
+     8.4
+    ],
+    "kaydir": [
+     0,
+     0,
+     0.9
     ]
    }
   },
@@ -602,8 +608,10 @@
    "nesneler": [
     {
      "tip": "siluet",
-     "kelime": "kurtuldu",
-     "boy": 1.15
+     "kelime": "Sence",
+     "boy": 1.15,
+     "takim": true,
+     "gecikme": -0.4
     },
     {
      "tip": "parasut",

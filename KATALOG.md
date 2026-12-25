@@ -20,7 +20,7 @@ Her nesne/kamera/grafik/sfx öğesinde an, saniye yerine **kelimeye** bağlanır
 - cadir: don(rad), isik 0-1, yirtik + kelime (yırtılma anı), cokmus, gomulu, ezilme:{kelime}
 - kisiler: adet, poz dur|yuru|kos|otur, yon(derece, 0=kameraya), dizilis sira|yan|halka|dagınık, canta, yalin (ince giyimli), fener, gizli (kelime anında belirir)
 - ayak_izi: yollar, uzunluk, yon, yalin, canli (ilerleyerek belirir), hiz, parla
-- agac (dev ağaç; boy) · ates (sonuk) · isik_sutunu: noktalar [[x,z],...] · esyalar (bot, çanta, konserve) · cig (kelime) · ev (sonuk; kelime=ışık söner) · siluet (kelime, boy)
+- agac (dev ağaç; boy) · ates (sonuk) · isik_sutunu: noktalar [[x,z],...] · esyalar (bot, çanta, konserve) · cig (kelime) · ev (sonuk; kelime=ışık söner) · siluet (kelime, boy; takim:true = takım elbiseli, kısa saçlı, evrak çantalı erkek; yoksa pelerinli figür)
 - parasut (yukseklik; kelime=atlayış anı, iner) · kravat, evrak_cantasi (not [satırlar], kelime=not düşer), banknot (adet; deste) → `masa` ortamında, kamera "tepeden" · banknot eski:true → `col` ortamında kuma saçılmış çürük para
 - kaburga (hologram göğüs kafesi; kelime=kırılma), radyasyon, soru → `bosluk` ortamında
 - dosya → `masa` ortamında: baslik, satirlar [≤4], fotolar [≤3 alt yazı], kisi [her fotoğraftaki kişi sayısı], damga (kelime=vuruş). kamera "tepeden", yukseklik [10,8]

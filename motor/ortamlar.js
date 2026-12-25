@@ -20,6 +20,15 @@ function isiklar(S,Z,o){const hm=new T.HemisphereLight(Z.gokort,Z.yer,Z.ort*2);S
  const d=new T.DirectionalLight(Z.isik,Z.guc);d.position.set(...Z.yon).multiplyScalar(1.4);d.castShadow=true;d.shadow.mapSize.set(2048,2048);
  const c=d.shadow.camera,r=o.golge||26;c.left=c.bottom=-r;c.right=c.top=r;c.near=1;c.far=160;d.shadow.bias=-.0006;d.shadow.normalBias=.05;d.shadow.radius=3;S.add(d,d.target);return d}
 // Yağan kar / toz: kameranın çevresinde sonsuz sarılan kutu
+// Çizgi halinde yağan, kamerayı izleyen yağmur
+export function yagmur({n=4200,kutu=[24,20,24],hiz=[-3,-19,1],boy=.6,en=.0065,renk=0xb9d2ee,opak=.42}={}){const R=tohum(11),p=new Float32Array(n*12),k=new Float32Array(n*8),r=new Float32Array(n*4),I=[];
+ for(let i=0;i<n;i++){const a=[R(),R(),R()],q=R();for(let j=0;j<4;j++){p.set(a,(i*4+j)*3);k.set([j&1?1:-1,j>>1],(i*4+j)*2);r[i*4+j]=q}const b=i*4;I.push(b,b+1,b+2,b+1,b+3,b+2)}
+ const g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(p,3));g.setAttribute('k',new T.BufferAttribute(k,2));g.setAttribute('r',new T.BufferAttribute(r,1));g.setIndex(I);
+ const m=new T.ShaderMaterial({transparent:true,depthWrite:false,side:T.DoubleSide,uniforms:{t:{value:0},K:{value:new T.Vector3(...kutu)},V:{value:new T.Vector3(...hiz)},b:{value:boy},e:{value:en},c:{value:new T.Color(renk)},o:{value:opak}},
+ vertexShader:`attribute vec2 k;attribute float r;uniform float t,b,e;uniform vec3 K,V;varying float a;void main(){vec3 q=position*K+V*t*(.8+.4*r);q=mod(q-cameraPosition+K*.5,K)-K*.5;float d=length(q);vec3 y=normalize(V);q+=y*b*(k.y-.5)*(.6+.8*r)+normalize(cross(y,q))*k.x*e*(.6+d*.09);
+ a=smoothstep(1.2,3.,d)*(1.-smoothstep(K.x*.36,K.x*.5,d))*(.35+.65*k.y)*(.5+.5*r);gl_Position=projectionMatrix*viewMatrix*vec4(q+cameraPosition,1.);}`,
+ fragmentShader:'varying float a;uniform vec3 c;uniform float o;void main(){gl_FragColor=vec4(c,a*o);}'});
+ const M=new T.Mesh(g,m);M.frustumCulled=false;M.renderOrder=5;M.guncelle=t=>{m.uniforms.t.value=t};return M}
 export function parcacik({n=2600,kutu=[26,20,26],hiz=[-3.2,-1.6,.8],boy=.055,renk=0xffffff,opak=.85,salin=.5,tohumu=5}){
  const g=new T.BufferGeometry(),p=new Float32Array(n*3),r=new Float32Array(n*2),R=tohum(tohumu);
  for(let i=0;i<n;i++){p[i*3]=R();p[i*3+1]=R();p[i*3+2]=R();r[i*2]=R();r[i*2+1]=R()}
@@ -72,7 +81,7 @@ const K={
  orman(S,Z,o){const kr=o.kar??1;const H=(x,z)=>fbm(x*.08,z*.08,4)*2.4-1.2+fbm(x*.6,z*.6,2)*.18;
   S.add(arazi(H,{renk:kr?[0xd5e2f0,0xa9bdd6]:[0x2a2a1e,0x171c12],parilti:kr}));if(kr)daglar(S,[0xc9d7ea,0x2a3345]);
   if(o.agac!==0)orman(S,H,{n:o.agac??300,kar:kr?.75:-.1,ic:o.acik??7,dis:56});
-  const P=parcacik(o.yagmur?{n:3500,hiz:[-3,-17,1],boy:.035,salin:0,opak:.45,renk:0xaac4dd}:kr?{n:1700,hiz:[-.8,-1.1,.3],boy:.05}:{n:500,hiz:[.2,.12,.1],boy:.03,opak:.5,renk:0xffe0a0});S.add(P);
+  const P=o.yagmur?yagmur():parcacik(kr?{n:1700,hiz:[-.8,-1.1,.3],boy:.05}:{n:500,hiz:[.2,.12,.1],boy:.03,opak:.5,renk:0xffe0a0});S.add(P);
   const s=sisler(S,H,{opak:kr?.12:.2,renk:Z.isik,hiz:-.8,yuk:.9});return{H,gun:t=>{P.guncelle(t);s(t)}}},
  okyanus(S,Z,o){const siddet=o.dalga??1;const D=[[1,.25,.055,1.1,.9],[.6,-.8,.11,1.5,.5],[-.3,.9,.2,2.1,.24],[.9,.6,.37,2.7,.12]];
   const H=(x,z,t=0)=>{let h=0;for(const[a,b,k,w,A]of D)h+=Math.sin((x*a+z*b)*k*2.2+t*w)*A*siddet;return h};
@@ -82,7 +91,7 @@ const K={
    s.vertexShader=s.vertexShader.replace('#include <common>','#include <common>\nvarying vec3 wp;'+fn).replace('#include <beginnormal_vertex>','vec2 q=position.xz;float e=.3,h0=dl(q);vec3 objectNormal=normalize(vec3(h0-dl(q+vec2(e,0.)),e,h0-dl(q+vec2(0.,e))));').replace('#include <begin_vertex>','vec3 transformed=position;transformed.y+=h0;wp=transformed;');
    s.fragmentShader=s.fragmentShader.replace('#include <common>',`#include <common>\nvarying vec3 wp;uniform float t,sd;${GLSLGUR}`).replace('#include <normal_fragment_maps>',`vec2 pp=wp.xz*.9+t*vec2(.35,.2);float n0=fb(pp);vec3 bm=vec3(fb(pp+vec2(.1,0.))-n0,0.,fb(pp+vec2(0.,.1))-n0)*3.2;normal=normalize(normal-(viewMatrix*vec4(bm,0.)).xyz);`)
    .replace('#include <color_fragment>',`float kp=smoothstep(.9,2.1,wp.y/max(sd,.4)+fb(wp.xz*1.3+t*.3)*1.6-.6)*smoothstep(.35,.6,fb(wp.xz*3.));diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.62,.72,.78),kp*.8);`)};
-  const w=new T.Mesh(g,m);w.receiveShadow=true;S.add(w);const f=o.zaman=='firtina';const P=parcacik(f?{n:3500,hiz:[-5,-17,1],boy:.035,salin:0,opak:.45,renk:0xaac4dd}:{n:500,hiz:[-1,.1,.2],boy:.03,opak:.35});S.add(P);
+  const w=new T.Mesh(g,m);w.receiveShadow=true;S.add(w);const f=o.zaman=='firtina';const P=f?yagmur({hiz:[-6,-18,1]}):parcacik({n:500,hiz:[-1,.1,.2],boy:.03,opak:.35});S.add(P);
   const s=sisler(S,()=>0,{opak:.16,renk:Z.isik,hiz:-1.5,yuk:2.5,alan:60,boy:26});return{H,su:true,gun:t=>{u.t.value=t;P.guncelle(t);s(t)}}},
  col(S,Z,o){const H=(x,z)=>sirt(x*.018+2,z*.03,3)*7-3.5+fbm(x*.2,z*.2,3)*.5-yum(14,4,Math.hypot(x,z))*0;S.add(arazi(H,{renk:[0xb98a5a,0x8e6238],boy:240,bol:260}));daglar(S,[0xa87a50,0x4a3020],{ic:130,yuk:50});
   const P=parcacik({n:900,hiz:[-4,.1,.6],boy:.03,opak:.4,renk:0xffd9a0});S.add(P);const s=sisler(S,H,{opak:.14,renk:0xd9ab78,hiz:-3});return{H,gun:t=>{P.guncelle(t);s(t)}}},
