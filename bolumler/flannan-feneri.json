@@ -1,6 +1,6 @@
 {
  "id": "flannan-feneri",
- "baslik": "3 Fener Bekçisi Bir Gecede Yok Oldu… Flannan Adası",
+ "baslik": "3 Fener Bekçisi Aynı Gün Yok Oldu… Flannan Adası",
  "aciklama": "1900 yılının aralık ayında, İskoçya açıklarındaki ıssız bir adada üç fener bekçisi iz bırakmadan kayboldu. Sence onlara ne oldu?",
  "etiketler": [
   "flannan",
@@ -19,7 +19,7 @@
  "kapak_an": 1.2,
  "sahneler": [
   {
-   "metin": "Üç adam, ıssız bir adadaki fenerde, bir gecede yok oldu.",
+   "metin": "Üç adam, ıssız bir adadaki fenerde, aynı gün yok oldu.",
    "ortam": {
     "tip": "okyanus",
     "zaman": "firtina",
@@ -78,7 +78,8 @@
      "kelime": "yok",
      "ses": 0.6
     }
-   ]
+   ],
+   "ton": "Urgent, tense hook; stress on 'aynı gün'."
   },
   {
    "metin": "Geriye tek bir iz bile kalmadı. Bugün bile, kimse gerçeği bilmiyor.",
@@ -117,7 +118,8 @@
      "metin": "Flannan Feneri",
      "an": 0.1
     }
-   ]
+   ],
+   "ton": "Sudden quiet; slow, heavy, chilling."
   },
   {
    "metin": "Aralık [1900|bin dokuz yüz]. İskoçya açıklarında, küçücük bir ada. Fenerin ışığı günlerdir *yanmıyordu*.",
@@ -175,7 +177,8 @@
      "alt": "26 Aralık 1900",
      "an": 0.15
     }
-   ]
+   ],
+   "ton": "Calm, steady scene-setting; ominous weight on the last sentence."
   },
   {
    "metin": "Yardım gemisi yaklaştı, düdük çaldı, işaret fişeği attı. Cevap *yoktu*.",
@@ -243,7 +246,8 @@
      "kelime": "yoktu",
      "ses": 0.5
     }
-   ]
+   ],
+   "ton": "Growing unease, clipped rhythm; then a flat, hollow 'yoktu'."
   },
   {
    "metin": "İçeride yataklar dağınıktı, saat *durmuştu*. Ve bir yağmurluk hâlâ askıdaydı.",
@@ -328,10 +332,11 @@
      "ses": 0.35
     }
    ],
-   "poz": 1.35
+   "poz": 1.35,
+   "ton": "Hushed discovery, moving through empty rooms; lingering on the raincoat."
   },
   {
-   "metin": "Yani biri, o fırtınaya *montsuz* çıkmıştı.",
+   "metin": "Yani biri, dışarıya *montsuz* çıkmıştı.",
    "ortam": {
     "tip": "okyanus",
     "zaman": "firtina",
@@ -365,7 +370,8 @@
      "an": 0,
      "ses": 0.6
     }
-   ]
+   ],
+   "ton": "Low, disbelieving realisation."
   },
   {
    "metin": "Batı iskelesinde, demir korkuluklar bile yerinden *sökülmüştü*.",
@@ -426,7 +432,8 @@
      "kelime": "sökülmüştü",
      "ses": 0.6
     }
-   ]
+   ],
+   "ton": "Grave, awed by the force of the sea."
   },
   {
    "metin": "Resmî rapora göre, dev bir *dalga* üçünü birden yakalayıp denize sürükledi. Ama bunu gören kimse yoktu.",
@@ -491,7 +498,8 @@
      "kelime": "dalga",
      "guc": 0.7
     }
-   ]
+   ],
+   "ton": "Dry official tone, intensity rising with the wave; then lower, doubtful last sentence."
   },
   {
    "metin": "Anlatılan yarım kalmış sofra ise, sonradan yazılan bir şiirden geliyor. Cesetleri ise, hiçbir zaman *bulunamadı*.",
@@ -532,10 +540,11 @@
      5,
      3
     ]
-   }
+   },
+   "ton": "Confidential, setting the record straight; then sober and final."
   },
   {
-   "metin": "Kurallara göre fener asla boş bırakılmazdı. Peki, üçü birden neden dışarı çıktı? Sence o gece ne gördüler?",
+   "metin": "Kurallara göre fener asla boş bırakılmazdı. Peki, üçü birden neden dışarı çıktı? Sence o gün ne gördüler?",
    "ortam": {
     "tip": "okyanus",
     "zaman": "firtina",
@@ -611,7 +620,8 @@
      "gecikme": 0.4,
      "ses": 0.4
     }
-   ]
+   ],
+   "ton": "Near-whisper, intimate; slow haunting questions that linger."
   }
  ]
 }
